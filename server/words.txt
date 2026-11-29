@@ -2496,7 +2496,6 @@ alliaceae
 alliaceous
 alliance
 alliaria
-allice
 allied
 allies
 alligator
@@ -5797,6 +5796,7 @@ atechnic
 atelectasis
 ateleiosis
 ateleiotic
+atelic
 atelier
 ateliosis
 atenolol
@@ -12104,6 +12104,7 @@ callas
 callathump
 callback
 called
+callee
 caller
 callet
 calliandra
@@ -12159,7 +12160,6 @@ calming
 calmly
 calmness
 calms
-calmy
 calo
 calocarpum
 calocedrus
@@ -25725,7 +25725,6 @@ elk
 elkhound
 elkwood
 ell
-elli
 ellington
 ellipse
 ellipsis
@@ -25742,6 +25741,7 @@ elm
 elmont
 elms
 elmwood
+elmy
 elocute
 elocution
 elocutionary
@@ -35764,7 +35764,6 @@ healthier
 healthily
 healthiness
 healthy
-heame
 heap
 heaped
 heaps
@@ -38464,6 +38463,7 @@ icelander
 icelandic
 icelandicness
 iceman
+icemen
 icepick
 icers
 ices
@@ -43871,7 +43871,6 @@ lallans
 lallation
 lalled
 lalls
-lally
 lallygag
 lam
 lama
@@ -45169,7 +45168,6 @@ licentiate
 licentious
 licentiously
 licentiousness
-licet
 lichanura
 lichee
 lichen
@@ -45331,7 +45329,6 @@ liliopsida
 lilith
 lilium
 liliuokalani
-lille
 lillie
 lilliput
 lilliputian
@@ -48540,6 +48537,7 @@ measurement
 measurer
 measuring
 meat
+meatal
 meatball
 meath
 meatless
@@ -49279,6 +49277,7 @@ metalepsis
 metalhead
 metalize
 metallic
+metallically
 metallicity
 metallike
 metallize
@@ -51978,7 +51977,6 @@ mvule
 mvuli
 mwanza
 mwera
-myaceae
 myacidae
 myadestes
 myalgia
@@ -79075,6 +79073,7 @@ telfer
 telferage
 telia
 telic
+telically
 teliospore
 tell
 teller

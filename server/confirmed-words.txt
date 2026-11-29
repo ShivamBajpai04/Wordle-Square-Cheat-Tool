@@ -197,6 +197,8 @@ aliyah
 aliyot
 all
 allay
+allee
+allelic
 allium
 allod
 allot
@@ -206,6 +208,7 @@ alls
 allude
 alludes
 ally
+allyl
 alma
 alme
 almeh
@@ -434,6 +437,7 @@ assess
 atap
 ate
 atechnic
+atelic
 ates
 atigi
 atilt
@@ -899,7 +903,9 @@ caleche
 calk
 call
 calla
+callee
 callet
+calm
 calo
 calos
 cals
@@ -1011,6 +1017,7 @@ ceils
 cel
 cell
 cella
+celli
 cello
 celly
 cels
@@ -1947,6 +1954,7 @@ elk
 ell
 elm
 elms
+elmy
 eloin
 els
 else
@@ -2860,7 +2868,9 @@ helo
 helos
 help
 hem
+hematal
 hematic
+heme
 hemic
 hemin
 hemins
@@ -3064,6 +3074,8 @@ husk
 hut
 huts
 hyla
+hymen
+hymn
 hyoid
 hypo
 hypos
@@ -3076,6 +3088,7 @@ ibis
 ibises
 ice
 iced
+icemen
 ices
 ich
 icier
@@ -3107,6 +3120,7 @@ ignition
 ignitions
 ikat
 ilea
+ileac
 ilex
 iliads
 ilka
@@ -3527,6 +3541,8 @@ latch
 latched
 late
 lated
+lateen
+lately
 laten
 later
 latex
@@ -3548,6 +3564,7 @@ law
 lax
 lay
 layman
+laymen
 lays
 laze
 lea
@@ -3666,6 +3683,7 @@ lifts
 light
 like
 liked
+lilac
 lilo
 lilt
 lilts
@@ -4040,6 +4058,7 @@ means
 meant
 measle
 meat
+meatal
 meats
 mecca
 mech
@@ -4067,6 +4086,7 @@ meh
 mel
 melamine
 meld
+melic
 mell
 mels
 melt
@@ -4121,6 +4141,8 @@ met
 meta
 metage
 metal
+metallic
+metallically
 metals
 mete
 meted
@@ -6789,6 +6811,7 @@ tam
 tamarau
 tame
 tamed
+tamely
 tames
 tamest
 tams
@@ -6888,7 +6911,9 @@ teles
 telework
 telex
 telic
+telically
 tell
+telly
 telnet
 teloi
 telome
