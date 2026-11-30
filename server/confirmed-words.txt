@@ -2124,6 +2124,11 @@ exsert
 extend
 extending
 extent
+extort
+extortion
+extortionist
+extortions
+extorts
 extra
 exult
 exultant
@@ -3202,6 +3207,9 @@ intel
 inter
 inti
 into
+intort
+intro
+introit
 inure
 inured
 inures
@@ -3222,6 +3230,8 @@ irid
 iron
 irone
 ironed
+ironist
+irons
 isba
 island
 islands
@@ -3711,11 +3721,14 @@ ling
 lingo
 lingy
 lino
+lins
 lint
 lints
+linty
 linum
 liny
 lion
+lions
 lip
 lipa
 lipas
@@ -3778,6 +3791,7 @@ logos
 loid
 loids
 loin
+loins
 lol
 loll
 lolls
@@ -3898,6 +3912,7 @@ lyres
 lysate
 lyse
 lysed
+lysin
 lytic
 maar
 mabe
@@ -4562,6 +4577,7 @@ nites
 niton
 nitre
 nitres
+nitro
 nits
 nitty
 nixe
@@ -4592,7 +4608,9 @@ noil
 noils
 noily
 noir
+noirs
 noise
+noisy
 nolo
 nom
 noma
@@ -4857,6 +4875,7 @@ orgy
 orle
 orles
 orlon
+ornis
 orphism
 orpin
 orpine
@@ -5793,6 +5812,8 @@ rink
 rins
 rinser
 rinses
+riot
+riots
 rip
 ripe
 ripely
@@ -5842,6 +5863,7 @@ rogue
 roid
 roil
 roils
+roily
 role
 roles
 rolf
@@ -5887,12 +5909,15 @@ rota
 rote
 rotes
 roti
+rotini
+rotinis
 rotis
 rotl
 rotls
 roto
 rotors
 rots
+rotte
 roue
 roues
 roup
@@ -6471,6 +6496,7 @@ snoose
 snore
 snorkel
 snorkeling
+snort
 snottier
 snug
 soap
@@ -6657,6 +6683,7 @@ stonily
 stool
 stop
 stot
+stotin
 streps
 strew
 strive
@@ -6959,6 +6986,7 @@ tests
 tet
 tethering
 tethers
+tetri
 tets
 tetter
 tew
@@ -6966,6 +6994,7 @@ tews
 text
 texter
 texters
+texts
 thae
 than
 that
@@ -7040,6 +7069,7 @@ tingle
 tingler
 tinglier
 tings
+tinily
 tining
 tinmen
 tins
@@ -7132,11 +7162,17 @@ torc
 tore
 torero
 tori
+torn
 toro
 toroth
 torr
 torrefy
 tors
+torsi
+torsion
+tort
+torte
+torts
 torula
 tory
 tosa
@@ -7153,6 +7189,7 @@ totem
 totems
 tother
 tots
+totty
 tough
 toughed
 toupee
@@ -7204,6 +7241,7 @@ trocar
 trod
 trode
 troffer
+trois
 troke
 troked
 troland
@@ -7214,7 +7252,10 @@ tronas
 trop
 trope
 trophies
+trot
+trots
 trotyl
+trotyls
 trou
 trow
 trowel
@@ -7795,6 +7836,8 @@ xenic
 xerarch
 xeric
 xerus
+xyst
+xystoi
 yage
 yager
 yagers

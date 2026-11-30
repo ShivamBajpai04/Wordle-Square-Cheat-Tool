@@ -28176,6 +28176,8 @@ extortionate
 extortionately
 extortioner
 extortionist
+extortions
+extorts
 extra
 extracellular
 extract
@@ -40794,6 +40796,7 @@ intonate
 intonation
 intone
 intoned
+intort
 intoxicant
 intoxicate
 intoxicated
@@ -45527,6 +45530,7 @@ linocut
 linoleum
 linos
 linotype
+lins
 linseed
 linstock
 lint
@@ -46028,7 +46032,6 @@ loids
 loin
 loincloth
 loins
-loirs
 loiseleuria
 loiter
 loiterer
@@ -67594,7 +67597,6 @@ rioting
 riotous
 riotously
 riots
-rioty
 rip
 riparia
 riparian
@@ -67935,7 +67937,6 @@ roneograph
 rones
 ronin
 ronne
-ronte
 rontgen
 ronuk
 roo
@@ -68093,6 +68094,8 @@ rothschild
 roti
 rotifer
 rotifera
+rotini
+rotinis
 rotis
 rotisserie
 rotl
@@ -68115,7 +68118,6 @@ rotterdam
 rotting
 rotto
 rottweiler
-rotty
 rotund
 rotunda
 rotundity
@@ -73510,7 +73512,6 @@ snort
 snorter
 snorting
 snorts
-snorty
 snot
 snots
 snottier
@@ -75949,7 +75950,6 @@ stoically
 stoichiometric
 stoichiometry
 stoicism
-stoit
 stoke
 stoked
 stokehold
@@ -76070,6 +76070,7 @@ storyline
 storyteller
 stoss
 stot
+stotin
 stotinka
 stots
 stott
@@ -76516,8 +76517,6 @@ styre
 styrene
 styrofoam
 styron
-styte
-styx
 suability
 suasible
 suasion
@@ -80421,6 +80420,7 @@ tinglier
 tingling
 tingly
 tings
+tinily
 tininess
 tining
 tinker
@@ -80493,7 +80493,6 @@ tiring
 tirl
 tirls
 tiro
-tirol
 tirolean
 tiros
 tirrs
@@ -80934,7 +80933,6 @@ tores
 tori
 toric
 torii
-torino
 torment
 tormented
 tormenter
@@ -82098,6 +82096,7 @@ trotskyist
 trotskyite
 trotter
 trotyl
+trotyls
 trou
 troubadour
 trouble
@@ -82784,7 +82783,6 @@ tyrosinemia
 tyrothricin
 tyson
 tythe
-tyto
 tytonidae
 tzar
 tzara
@@ -89316,7 +89314,9 @@ xyphophorus
 xyridaceae
 xyridales
 xyris
+xyst
 xysti
+xystoi
 xysts
 yaass
 yabas
