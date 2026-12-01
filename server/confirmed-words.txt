@@ -147,6 +147,7 @@ ain
 ains
 aioli
 air
+airest
 airman
 airn
 airs
@@ -290,6 +291,7 @@ anear
 anears
 anes
 anga
+anglo
 ani
 anil
 anils
@@ -2013,6 +2015,7 @@ eosin
 epee
 epibolic
 epic
+epigon
 epistle
 epithet
 epithets
@@ -2061,6 +2064,7 @@ estate
 estop
 estray
 estrin
+estriol
 estrual
 ests
 eta
@@ -2227,7 +2231,9 @@ feet
 feh
 fehs
 feign
+fell
 felt
+felts
 fem
 feme
 fen
@@ -2238,13 +2244,16 @@ feod
 feods
 fer
 fere
+feria
 ferly
+fern
 ferrotype
 ferry
 ferula
 fes
 fess
 fesse
+fest
 fet
 feta
 fetal
@@ -3131,6 +3140,9 @@ iliads
 ilka
 ilks
 ill
+iller
+illest
+ills
 illude
 illudes
 illume
@@ -3643,6 +3655,7 @@ lessees
 lessen
 lessens
 lesser
+lest
 let
 letch
 lets
@@ -3784,8 +3797,11 @@ lode
 lodicule
 loess
 loesses
+logan
 loge
+logia
 logic
+login
 logo
 logos
 loid
@@ -4766,6 +4782,7 @@ oik
 oiks
 oil
 oiled
+oiler
 oilman
 oils
 oily
@@ -5081,6 +5098,7 @@ peke
 pele
 pelite
 pelt
+pelts
 pen
 pend
 penes
@@ -5107,6 +5125,7 @@ perea
 pereia
 peres
 peri
+perigon
 peril
 perlite
 perm
@@ -5173,6 +5192,7 @@ pig
 pigboat
 pigeon
 pigeonholing
+pignoli
 pignus
 pike
 piker
@@ -5347,11 +5367,13 @@ presa
 prese
 press
 presses
+prest
 prester
 pretor
 prex
 prey
 prier
+prig
 pro
 proa
 proas
@@ -5797,6 +5819,9 @@ rigs
 rile
 riles
 rill
+rille
+rilles
+rills
 rim
 rime
 rimes
@@ -5820,6 +5845,7 @@ ripely
 ripen
 riper
 ripes
+ripest
 ripper
 rips
 rise
@@ -6205,6 +6231,7 @@ sensum
 sent
 senti
 sents
+sepia
 seps
 sept
 septs
@@ -6220,9 +6247,13 @@ serape
 serapes
 sere
 seres
+serf
 serge
 series
 serin
+sering
+seringa
+serpigo
 sers
 serum
 servant
@@ -6627,6 +6658,8 @@ sped
 speel
 speels
 speer
+spell
+spelt
 sperm
 spew
 sphere
@@ -6640,6 +6673,8 @@ sponge
 spoon
 spoons
 spore
+sprig
+spring
 spun
 spunk
 squad
@@ -7225,6 +7260,12 @@ trier
 triers
 tries
 trig
+trill
+triller
+trillion
+trillionaire
+trillionaires
+trills
 trim
 trimly
 trio

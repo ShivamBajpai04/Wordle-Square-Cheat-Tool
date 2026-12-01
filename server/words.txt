@@ -1992,6 +1992,7 @@ airdrop
 aired
 airedale
 airer
+airest
 airfare
 airfield
 airflow
@@ -29200,6 +29201,7 @@ fes
 fescue
 fess
 fesse
+fest
 festa
 festal
 fester
@@ -33450,8 +33452,6 @@ golliwog
 golliwogg
 golly
 golosh
-golpe
-golps
 gombo
 gombrowicz
 gomel
@@ -38698,7 +38698,6 @@ iliad
 iliads
 ilial
 iliamna
-ilion
 ilium
 ilk
 ilka
@@ -38720,6 +38719,7 @@ illegitimacy
 illegitimate
 illegitimately
 iller
+illest
 illiberal
 illiberality
 illiberally
@@ -38740,6 +38740,7 @@ illogical
 illogicality
 illogically
 illogicalness
+ills
 illude
 illudes
 illume
@@ -44926,7 +44927,6 @@ lered
 leresis
 lermontov
 lerner
-lerps
 lesbian
 lesbianism
 lesbos
@@ -44947,6 +44947,7 @@ lesser
 lessing
 lesson
 lessor
+lest
 lests
 lesvos
 let
@@ -46070,7 +46071,6 @@ loners
 lonesome
 lonesomeness
 long
-longa
 longan
 longanberry
 longanimity
@@ -53588,7 +53588,6 @@ noisomeness
 noisy
 nokes
 nolina
-nolle
 nolo
 nolos
 nom
@@ -55186,7 +55185,6 @@ olmec
 olmsted
 ology
 olpae
-olpes
 olympia
 olympiad
 olympian
@@ -59857,6 +59855,7 @@ pigman
 pigment
 pigmentation
 pigmy
+pignoli
 pignolia
 pignus
 pignut
@@ -60048,7 +60047,6 @@ pinny
 pinochle
 pinocle
 pinocytosis
-pinol
 pinole
 pinon
 pinophytina
@@ -60724,7 +60722,6 @@ plodding
 ploddingly
 plods
 ploit
-plong
 plonk
 plop
 plops
@@ -62437,7 +62434,6 @@ preys
 priacanthidae
 priacanthus
 prial
-prian
 priapic
 priapism
 priapus
@@ -67514,7 +67510,6 @@ rigidly
 rigidness
 rigmarole
 rigmo
-rigol
 rigor
 rigorous
 rigorously
@@ -67538,6 +67533,7 @@ rilievo
 rilke
 rill
 rille
+rilles
 rills
 rilly
 rim
@@ -67610,6 +67606,7 @@ ripeness
 ripening
 riper
 ripes
+ripest
 ripoff
 riposte
 ripped
@@ -71061,7 +71058,6 @@ serfs
 serge
 sergeant
 serger
-seria
 serial
 serialisation
 serialise
@@ -71085,6 +71081,8 @@ serigraph
 serigraphy
 serin
 serine
+sering
+seringa
 seriocomedy
 seriocomic
 seriocomical
@@ -71119,6 +71117,7 @@ serpens
 serpent
 serpentes
 serpentine
+serpigo
 serranid
 serranidae
 serranus
@@ -74702,7 +74701,6 @@ spilogale
 spilt
 spims
 spin
-spina
 spinach
 spinacia
 spinal
@@ -74858,7 +74856,6 @@ splitter
 splitting
 splitworm
 splodge
-splog
 splosh
 splotch
 splotched
@@ -81874,11 +81871,15 @@ trilingual
 trilisa
 trill
 trilled
+triller
 trilliaceae
 trilling
 trillion
+trillionaire
+trillionaires
 trillionth
 trillium
+trills
 trilobate
 trilobated
 trilobed
