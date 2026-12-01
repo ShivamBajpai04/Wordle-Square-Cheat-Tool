@@ -1330,5 +1330,17 @@
     "precision": 88.9,
     "dictionaryAdded": 11,
     "dictionaryRemoved": 11
+  },
+  {
+    "date": "2026-12-01",
+    "totalActual": 88,
+    "totalPredicted": 87,
+    "hits": 73,
+    "missed": 15,
+    "falsePositives": 14,
+    "recall": 83,
+    "precision": 83.9,
+    "dictionaryAdded": 15,
+    "dictionaryRemoved": 14
   }
 ]
