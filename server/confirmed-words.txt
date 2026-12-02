@@ -1138,6 +1138,7 @@ clearly
 cleat
 cleating
 cleek
+clef
 cleg
 clepe
 climate
@@ -1280,6 +1281,7 @@ consumer
 consumerism
 consumerisms
 consumes
+conte
 conus
 cony
 coo
@@ -1287,7 +1289,12 @@ cooed
 cool
 cooly
 coon
+coons
+coontie
+coop
 coos
+coot
+cootie
 cope
 coped
 cor
@@ -1301,6 +1308,7 @@ corn
 corned
 corner
 corny
+coronet
 corrosive
 cors
 cory
@@ -1385,6 +1393,7 @@ cullet
 cullied
 cully
 cult
+culti
 cunit
 cunits
 curb
@@ -1434,6 +1443,7 @@ cutey
 cutie
 cutin
 cutins
+cutis
 cuts
 cutter
 cyan
@@ -1960,7 +1970,9 @@ elmy
 eloin
 els
 else
+eluent
 elusory
+elute
 eluting
 email
 eme
@@ -2346,6 +2358,7 @@ floorless
 floors
 flub
 flue
+fluent
 fluke
 flung
 flute
@@ -3294,6 +3307,7 @@ jets
 jibs
 jink
 jinker
+jins
 joe
 jogs
 join
@@ -3611,6 +3625,9 @@ leaser
 leases
 leashes
 lech
+lectin
+lectins
+lector
 led
 lede
 lee
@@ -3893,6 +3910,7 @@ luna
 lunas
 lune
 lunes
+lunet
 lung
 lungs
 lunier
@@ -4536,6 +4554,7 @@ nesses
 nest
 nests
 net
+netop
 nets
 nett
 netter
@@ -4607,6 +4626,7 @@ nock
 nocked
 nocking
 nocks
+noctule
 nod
 nodder
 node
@@ -4679,6 +4699,10 @@ novice
 noway
 nth
 nuclear
+nucleon
+nucleons
+nucleoprotein
+nucleoproteins
 nude
 nuder
 nudes
@@ -5314,9 +5338,11 @@ pommy
 pomp
 pomps
 poms
+ponce
 pond
 ponder
 pone
+ponent
 pong
 pongs
 pons
@@ -5325,6 +5351,7 @@ poods
 pooh
 poon
 poons
+poor
 poos
 pore
 port
@@ -5336,6 +5363,7 @@ posey
 posh
 posy
 pot
+potence
 potman
 pots
 potsie
@@ -5389,6 +5417,8 @@ proning
 pros
 protea
 protei
+protein
+proteins
 protyl
 protyle
 prove
@@ -5920,6 +5950,7 @@ roose
 roosed
 roost
 root
+rootle
 roots
 rope
 ropiest
@@ -6528,6 +6559,7 @@ snore
 snorkel
 snorkeling
 snort
+snot
 snottier
 snug
 soap
@@ -6989,6 +7021,7 @@ tenants
 tend
 tending
 tenia
+tenor
 tens
 tenser
 tent
@@ -7175,10 +7208,12 @@ tome
 toms
 ton
 tonal
+tone
 tong
 tonic
 tonier
 tonlet
+tons
 tonus
 too
 took

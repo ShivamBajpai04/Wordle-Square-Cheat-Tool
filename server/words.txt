@@ -18116,7 +18116,6 @@ coroneted
 coronilla
 coronion
 coropuna
-corot
 corozo
 corporal
 corporality
@@ -19537,7 +19536,6 @@ cunctator
 cundy
 cuneal
 cuneate
-cunei
 cuneiform
 cuneus
 cuniculus
@@ -25777,6 +25775,7 @@ elude
 eluded
 eludes
 eluding
+eluent
 elusion
 elusive
 elusiveness
@@ -40223,7 +40222,6 @@ innumerable
 innumerableness
 innumerate
 innumerous
-inocor
 inoculant
 inoculate
 inoculating
@@ -41891,6 +41889,7 @@ jinnee
 jinni
 jinns
 jinrikisha
+jins
 jinx
 jinxed
 jinxes
@@ -41946,7 +41945,6 @@ jocundity
 jodhpur
 jodhpurs
 joe
-joel
 joewood
 joeys
 joffre
@@ -42048,7 +42046,6 @@ jotted
 jotter
 jotting
 jotty
-jotun
 jotunn
 joual
 jougs
@@ -44605,6 +44602,7 @@ lechwe
 lecithin
 lectern
 lectin
+lectins
 lector
 lects
 lecture
@@ -53526,6 +53524,7 @@ noctilucent
 noctua
 noctuid
 noctuidae
+noctule
 nocturia
 nocturnal
 nocturnally
@@ -54283,8 +54282,10 @@ nucleole
 nucleolus
 nucleon
 nucleonics
+nucleons
 nucleoplasm
 nucleoprotein
+nucleoproteins
 nucleoside
 nucleosynthesis
 nucleotide
@@ -61368,6 +61369,7 @@ ponds
 pondweed
 pondy
 pone
+ponent
 pones
 poney
 pong
@@ -62938,7 +62940,6 @@ proofread
 proofreader
 proofs
 prook
-proot
 prop
 propaedeutic
 propaedeutics
@@ -63137,6 +63138,7 @@ proteidae
 protein
 proteinaceous
 proteinase
+proteins
 proteinuria
 proteles
 proteolysis
@@ -67853,7 +67855,6 @@ roily
 roister
 roisterer
 rojak
-rojis
 rok
 rokes
 rokey
@@ -67965,7 +67966,6 @@ roominess
 roommate
 rooms
 roomy
-roons
 roops
 roopy
 roos
