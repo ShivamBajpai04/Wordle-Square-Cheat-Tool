@@ -137,6 +137,7 @@ aid
 aide
 aidmen
 ail
+ailing
 ails
 aim
 aimed
@@ -294,6 +295,7 @@ anga
 anglo
 ani
 anil
+anility
 anils
 anima
 anime
@@ -312,6 +314,7 @@ anode
 anodes
 anole
 anoles
+anomy
 anon
 anonym
 ansa
@@ -1731,6 +1734,7 @@ don
 dona
 done
 donee
+dong
 donna
 donnas
 donne
@@ -1773,6 +1777,7 @@ double
 doubleness
 doublenesses
 doubles
+doula
 doum
 douse
 douses
@@ -1816,6 +1821,7 @@ drys
 duad
 dual
 dualist
+duality
 duals
 dub
 dubs
@@ -1835,6 +1841,7 @@ duits
 duke
 dulia
 dull
+duly
 dum
 dune
 dunes
@@ -3149,7 +3156,9 @@ ikat
 ilea
 ileac
 ilex
+ilia
 iliads
+ilial
 ilka
 ilks
 ill
@@ -3523,6 +3532,7 @@ laics
 lain
 lair
 lairs
+laity
 lall
 lalled
 lam
@@ -3588,6 +3598,7 @@ lather
 lathers
 lathes
 lati
+latino
 lats
 latte
 latu
@@ -3693,6 +3704,7 @@ leys
 liana
 liane
 lianes
+liang
 liar
 lias
 lib
@@ -3773,6 +3785,7 @@ list
 listing
 lists
 lit
+litai
 lite
 lites
 litest
@@ -4311,6 +4324,8 @@ modem
 modeming
 modes
 mods
+modulating
+moduli
 mofo
 mogs
 moi
@@ -4345,6 +4360,7 @@ monas
 monde
 monic
 monie
+monilia
 monish
 monism
 monte
@@ -4388,6 +4404,10 @@ motey
 mots
 mott
 motts
+mould
+mouldy
+moult
+mount
 mourn
 mournful
 mournfully
@@ -4411,6 +4431,7 @@ mulla
 mullas
 mulls
 mums
+mung
 muni
 munis
 muntin
@@ -4714,6 +4735,8 @@ null
 nulls
 nuncio
 nuns
+nuptial
+nuptiality
 nurl
 nurls
 nurse
@@ -4887,7 +4910,9 @@ oppo
 oppos
 ops
 opt
+opting
 opts
+opuntia
 opus
 ora
 orad
@@ -5346,6 +5371,7 @@ ponent
 pong
 pongs
 pons
+pontil
 pood
 poods
 pooh
@@ -5368,6 +5394,7 @@ potman
 pots
 potsie
 pottos
+poult
 pout
 pouted
 pows
@@ -5450,6 +5477,7 @@ pung
 punk
 punkas
 puns
+punt
 pupil
 pups
 pure
@@ -6886,8 +6914,10 @@ tahr
 taiga
 tail
 tailer
+tailing
 tain
 tains
+taint
 taj
 tajes
 tala
@@ -6942,6 +6972,7 @@ tate
 tats
 tau
 taunt
+tauon
 taurine
 taurines
 taus
@@ -7112,6 +7143,7 @@ tike
 til
 tile
 tiler
+tiling
 till
 tils
 tilt
@@ -7414,6 +7446,7 @@ tyre
 tyring
 tyro
 udo
+udon
 udos
 uke
 ukes
@@ -7982,7 +8015,10 @@ youse
 yow
 yowe
 yowed
+yuan
+yulan
 yule
+yupon
 zas
 zeda
 zeds
