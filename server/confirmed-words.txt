@@ -1577,6 +1577,7 @@ demoed
 demoi
 demos
 demount
+demy
 den
 denar
 dene
@@ -1606,6 +1607,7 @@ devest
 devi
 deviance
 deviances
+devis
 devon
 devons
 devotes
@@ -1632,6 +1634,9 @@ dice
 dicer
 dices
 dick
+didie
+didies
+didy
 die
 died
 diel
@@ -1642,6 +1647,7 @@ diets
 dike
 dill
 dime
+dimes
 dimly
 dimply
 din
@@ -1655,6 +1661,7 @@ dinge
 dingo
 dink
 dino
+dins
 dint
 diode
 diol
@@ -1677,9 +1684,13 @@ dit
 dita
 dite
 dive
+dived
 diver
 divers
 dives
+divide
+divided
+divides
 divot
 doat
 doats
@@ -1869,6 +1880,7 @@ dust
 dustily
 dusting
 dye
+dyed
 dyer
 dyes
 dyne
@@ -1998,6 +2010,7 @@ emporia
 ems
 emu
 emus
+emyd
 enable
 enabled
 enamel
@@ -2034,6 +2047,8 @@ eosin
 epee
 epibolic
 epic
+epididymides
+epididymis
 epigon
 epistle
 epithet
@@ -2954,6 +2969,7 @@ hid
 hide
 hided
 hider
+hides
 hie
 hied
 hies
@@ -2995,6 +3011,8 @@ hists
 hit
 hits
 hive
+hived
+hives
 hoagie
 hoar
 hoars
@@ -3234,6 +3252,7 @@ inro
 inros
 ins
 inset
+inside
 insist
 intact
 integer
@@ -3285,6 +3304,7 @@ itemise
 items
 iterum
 its
+ivied
 ivies
 ivorier
 iwis
@@ -3317,6 +3337,11 @@ jibs
 jink
 jinker
 jins
+jive
+jived
+jives
+jivey
+jivy
 joe
 jogs
 join
@@ -4599,7 +4624,10 @@ nick
 nicker
 nicol
 nide
+nided
+nides
 nidget
+nidi
 niece
 nieve
 nieves
@@ -5128,6 +5156,8 @@ pecked
 pecs
 ped
 pedes
+pedi
+pedis
 peds
 pee
 peebeen
@@ -5233,6 +5263,7 @@ picker
 pickerel
 pics
 pie
+pied
 pier
 piers
 pies
@@ -6417,6 +6448,10 @@ sibs
 sic
 sice
 sics
+side
+sided
+sidh
+sidhe
 sidle
 sidles
 siege
@@ -6465,6 +6500,7 @@ sinus
 sinuses
 sip
 sipe
+siped
 sipes
 sir
 sire
@@ -6570,7 +6606,10 @@ sned
 snedded
 snell
 snib
+snide
 snip
+snipe
+sniped
 snips
 snit
 snits
@@ -7629,6 +7668,7 @@ veils
 vein
 veiner
 veiners
+veins
 veld
 velds
 vena
@@ -7710,6 +7750,7 @@ viruses
 vis
 visa
 vise
+vised
 vises
 visible
 visibles

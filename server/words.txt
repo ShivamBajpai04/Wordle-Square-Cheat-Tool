@@ -21404,6 +21404,7 @@ demureness
 demurrage
 demurral
 demurrer
+demy
 demyelinate
 demyelination
 demystify
@@ -22396,13 +22397,14 @@ dideoxycytosine
 dideoxyinosine
 diderot
 didie
+didies
 didion
-didis
 dido
 didos
 didot
 didrikson
 didst
+didy
 die
 dieback
 diebs
@@ -23510,12 +23512,12 @@ divertingly
 dives
 divest
 divestiture
-divey
 dividable
 divide
 divided
 dividend
 divider
+divides
 divination
 divinatory
 divine
@@ -26036,6 +26038,7 @@ emulsion
 emunctorium
 emure
 emus
+emyd
 emyde
 emydidae
 emyds
@@ -26737,6 +26740,7 @@ epidermal
 epidermic
 epidermis
 epidiascope
+epididymides
 epididymis
 epididymitis
 epidural
@@ -41910,6 +41914,7 @@ jived
 jiver
 jives
 jivey
+jivy
 jiz
 jnana
 joachim
@@ -53254,6 +53259,7 @@ nide
 nided
 nides
 nidget
+nidi
 nidicolous
 nidifugous
 nidor
@@ -58227,6 +58233,7 @@ pedes
 pedesis
 pedestal
 pedestrian
+pedi
 pediamycin
 pediapred
 pediatric
@@ -70599,7 +70606,6 @@ sehri
 sei
 seiche
 seidel
-seidh
 seidhr
 seifs
 seigneur
@@ -72169,7 +72175,7 @@ sideway
 sideways
 sidewinder
 sidewise
-sidey
+sidh
 sidha
 sidhe
 siding
@@ -72440,7 +72446,6 @@ sincerely
 sincerity
 sinciput
 sinclair
-sindhi
 sine
 sinecure
 sined
@@ -73446,6 +73451,7 @@ snifter
 snigger
 snip
 snipe
+sniped
 snipefish
 sniper
 snippet
@@ -73457,7 +73463,6 @@ snit
 snitch
 snitcher
 snits
-snive
 snivel
 sniveler
 sniveling
