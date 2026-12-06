@@ -10165,7 +10165,6 @@ bothrops
 bothy
 botonee
 botonnee
-botos
 botox
 botrychium
 botryoid
@@ -54236,6 +54235,7 @@ nowise
 nowness
 nowrooz
 nowruz
+nows
 nowts
 nowty
 nox
@@ -68096,7 +68096,6 @@ rotl
 rotls
 roto
 rotogravure
-roton
 rotor
 rotors
 rotos
@@ -72846,7 +72845,6 @@ skylight
 skyline
 skyre
 skyrocket
-skyrs
 skysail
 skyscraper
 skywalk
@@ -73530,7 +73528,6 @@ snowfall
 snowfield
 snowflake
 snowiness
-snowk
 snowman
 snowmobile
 snowplough
@@ -75192,9 +75189,7 @@ srbija
 sri
 sriracha
 sris
-srsly
 ssmg
-ssri
 stab
 stabber
 stabbing
@@ -80808,6 +80803,7 @@ tonsured
 tontine
 tonto
 tonus
+tony
 too
 took
 tool
@@ -80936,6 +80932,7 @@ toronto
 toros
 torot
 toroth
+torous
 torpedinidae
 torpediniformes
 torpedo
@@ -80961,6 +80958,7 @@ torse
 torsi
 torsion
 torsk
+torsks
 torso
 tort
 torta
@@ -81004,10 +81002,8 @@ tossed
 tosser
 tosses
 tossup
-tossy
 tost
 tostada
-tosyl
 tot
 total
 totaled
@@ -81143,7 +81139,6 @@ towny
 towpath
 towrope
 tows
-towsy
 towts
 towze
 towzy
@@ -85534,7 +85529,6 @@ ursid
 ursidae
 ursine
 ursinia
-urson
 ursulines
 ursus
 urtica
@@ -88755,6 +88749,7 @@ woke
 woken
 woker
 wokka
+woks
 wold
 wolds
 wolf
@@ -88819,6 +88814,7 @@ wongi
 wonk
 wonks
 wonky
+wons
 wont
 wonted
 wonton
@@ -89015,8 +89011,10 @@ worthwhileness
 worthy
 worts
 wos
+wost
 wot
 wotan
+wots
 wouk
 would
 woulda

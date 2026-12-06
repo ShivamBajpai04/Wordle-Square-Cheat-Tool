@@ -3285,6 +3285,7 @@ irone
 ironed
 ironist
 irons
+irony
 isba
 island
 islands
@@ -4739,6 +4740,8 @@ notal
 note
 nother
 notice
+notorious
+notoriously
 notum
 noun
 nouns
@@ -4746,6 +4749,7 @@ nous
 nova
 novice
 noway
+nows
 nth
 nuclear
 nucleon
@@ -6032,6 +6036,7 @@ rotl
 rotls
 roto
 rotors
+rotos
 rots
 rotte
 roue
@@ -6062,6 +6067,7 @@ ruin
 ruinate
 ruinates
 ruing
+ruins
 rukh
 rule
 ruler
@@ -6628,6 +6634,7 @@ snorkeling
 snort
 snot
 snottier
+snow
 snug
 soap
 soaper
@@ -6695,6 +6702,8 @@ sones
 song
 songs
 sonly
+sonorous
+sonorously
 sons
 sonsy
 sook
@@ -6813,11 +6822,15 @@ stir
 stiver
 stoa
 stoae
+stob
 stonily
+stony
 stool
 stop
+story
 stot
 stotin
+stow
 streps
 strew
 strive
@@ -7286,6 +7299,7 @@ tonier
 tonlet
 tons
 tonus
+tony
 too
 took
 tool
@@ -7306,15 +7320,20 @@ tori
 torn
 toro
 toroth
+torous
 torr
 torrefy
 tors
 torsi
 torsion
+torsk
+torsks
+torso
 tort
 torte
 torts
 torula
+torus
 tory
 tosa
 tosas
@@ -7958,7 +7977,11 @@ woes
 wok
 woke
 woker
+woks
 women
+wons
+wont
+wonts
 woo
 wood
 woods
@@ -7966,7 +7989,9 @@ wool
 wore
 work
 wort
+wost
 wot
+wots
 wove
 wrang
 wrap
