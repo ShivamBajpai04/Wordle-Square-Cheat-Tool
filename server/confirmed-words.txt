@@ -1096,6 +1096,9 @@ chimes
 chimp
 chip
 chis
+choc
+cholo
+cholos
 chon
 chop
 chose
@@ -1162,6 +1165,7 @@ close
 clot
 cloth
 clothlike
+clots
 cloud
 clouds
 clough
@@ -1173,6 +1177,9 @@ clueing
 clung
 clutter
 cluttering
+coach
+coachload
+coachloads
 coact
 coal
 coast
@@ -1200,6 +1207,9 @@ cogency
 cogent
 cogently
 cogs
+coho
+cohos
+cohost
 coif
 coil
 coiled
@@ -1465,6 +1475,7 @@ dada
 daddle
 dads
 daft
+dags
 dah
 dahl
 dahs
@@ -1499,9 +1510,11 @@ dared
 dares
 darn
 das
+dash
 data
 date
 dato
+datos
 davy
 daw
 daws
@@ -2473,6 +2486,7 @@ gable
 gabs
 gach
 gadi
+gads
 gae
 gaed
 gaen
@@ -2509,6 +2523,8 @@ gan
 gane
 gang
 gangs
+gaol
+gaols
 gap
 gape
 gaper
@@ -2525,6 +2541,8 @@ garring
 gars
 garters
 gas
+gash
+gasohol
 gast
 gat
 gate
@@ -2671,6 +2689,8 @@ glia
 glib
 glide
 glim
+gloat
+gloats
 glom
 glop
 gloss
@@ -2852,6 +2872,7 @@ hantavirus
 hantaviruses
 hantle
 hao
+haole
 haos
 hap
 haps
@@ -3045,8 +3066,10 @@ holing
 holk
 holked
 holm
+holme
 holms
 holo
+holos
 holp
 hols
 holt
@@ -3098,6 +3121,7 @@ hosel
 hosen
 hosey
 host
+hosta
 hots
 hove
 hover
@@ -3107,6 +3131,7 @@ howe
 howl
 howls
 hows
+hoya
 hoys
 huck
 hucks
@@ -3821,6 +3846,7 @@ litu
 live
 livre
 llama
+loach
 load
 loads
 loaf
@@ -3841,6 +3867,7 @@ locative
 locavore
 loch
 loche
+lochs
 loci
 locie
 locing
@@ -3903,12 +3930,15 @@ lost
 lostness
 lot
 lota
+lotah
 lotahs
+lotas
 loth
 loti
 lotic
 loto
 lots
+lotsa
 loud
 lough
 loup
@@ -4815,6 +4845,8 @@ obols
 oca
 ocas
 ocean
+ocelot
+ocelots
 oche
 ocker
 octal
@@ -6176,6 +6208,7 @@ sasin
 sass
 sassed
 sat
+satay
 sate
 sated
 satem
@@ -6391,6 +6424,7 @@ shamed
 shat
 shavie
 shavies
+shay
 she
 shea
 shed
@@ -6424,6 +6458,7 @@ shive
 shiver
 shlep
 sho
+shoat
 shoe
 shog
 shone
@@ -6432,6 +6467,7 @@ shool
 shools
 shorl
 shorls
+shot
 shrew
 shri
 shrimp
@@ -6801,6 +6837,7 @@ stat
 state
 staved
 staw
+stay
 steam
 stein
 stem
@@ -6823,6 +6860,7 @@ stiver
 stoa
 stoae
 stob
+stole
 stonily
 stony
 stool
@@ -7001,6 +7039,7 @@ tanker
 tannic
 tans
 tao
+taos
 tap
 tape
 tar
@@ -7337,6 +7376,7 @@ torus
 tory
 tosa
 tosas
+tosh
 tospot
 toss
 tossed

@@ -13926,7 +13926,6 @@ chachalaca
 chachka
 chack
 chacma
-chaco
 chad
 chadar
 chaddar
@@ -14873,6 +14872,7 @@ cholinesterase
 cholla
 cholo
 choloepus
+cholos
 chomp
 chomping
 chomsky
@@ -15584,7 +15584,6 @@ clemency
 clemens
 clement
 clementine
-clems
 clench
 clenched
 cleome
@@ -15903,6 +15902,8 @@ cnpz
 coach
 coachbuilder
 coaching
+coachload
+coachloads
 coachman
 coachwhip
 coachwoman
@@ -16218,6 +16219,7 @@ cohog
 cohort
 cohos
 cohosh
+cohost
 cohune
 coif
 coiffe
@@ -20143,6 +20145,7 @@ dagger
 daggerboard
 daggy
 dagos
+dags
 daguerre
 daguerreotype
 dah
@@ -31703,8 +31706,8 @@ gadjo
 gadoid
 gadolinite
 gadolinium
+gads
 gadsden
-gadso
 gadus
 gae
 gaed
@@ -33077,6 +33080,7 @@ gloaming
 gloat
 gloating
 gloatingly
+gloats
 glob
 global
 globalisation
@@ -48796,7 +48800,6 @@ melastomataceae
 melatonin
 melba
 melbourne
-melch
 melchior
 melchite
 meld
@@ -48857,7 +48860,6 @@ melon
 melons
 melophagus
 melopsittacus
-melosa
 melospiza
 melphalan
 melpomene
@@ -54777,6 +54779,7 @@ oceanus
 ocellated
 ocellus
 ocelot
+ocelots
 och
 oche
 ocher
@@ -54784,14 +54787,12 @@ oches
 ochlocracy
 ochna
 ochnaceae
-ochoa
 ochotona
 ochotonidae
 ochre
 ochroma
 ochronosis
 ochry
-ochs
 ocimum
 ocker
 ockham
@@ -55178,7 +55179,6 @@ ollas
 ollav
 ollie
 ollied
-olmec
 olmsted
 ology
 olpae
@@ -73708,7 +73708,6 @@ softy
 sogginess
 soggy
 soh
-soho
 sohs
 sohur
 soigne
