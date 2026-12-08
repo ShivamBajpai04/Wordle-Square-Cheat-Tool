@@ -160,6 +160,7 @@ aisles
 aits
 ajar
 akee
+akela
 akene
 akenes
 akin
@@ -194,9 +195,13 @@ aliments
 alist
 alit
 aliunde
+alive
 aliya
 aliyah
 aliyot
+alkali
+alkalize
+alkalized
 all
 allay
 allee
@@ -1616,10 +1621,12 @@ detect
 deter
 dev
 deva
+devel
 devest
 devi
 deviance
 deviances
+devil
 devis
 devon
 devons
@@ -1856,6 +1863,7 @@ dudes
 duds
 due
 duel
+duelli
 duello
 dues
 dugs
@@ -1930,6 +1938,7 @@ eats
 eau
 eaux
 eave
+eaved
 ebbs
 ebon
 eche
@@ -3198,6 +3207,7 @@ ignitions
 ikat
 ilea
 ileac
+ileal
 ilex
 ilia
 iliads
@@ -3405,6 +3415,7 @@ kail
 kain
 kains
 kaka
+kale
 kame
 kami
 kana
@@ -3584,6 +3595,7 @@ lain
 lair
 lairs
 laity
+lake
 lall
 lalled
 lam
@@ -3656,6 +3668,8 @@ latu
 laud
 lauds
 lav
+lave
+laved
 laveer
 lavs
 law
@@ -3686,6 +3700,8 @@ lease
 leaser
 leases
 leashes
+leave
+leaved
 lech
 lectin
 lectins
@@ -3844,6 +3860,7 @@ lithe
 lits
 litu
 live
+lived
 livre
 llama
 loach
@@ -7232,6 +7249,7 @@ ties
 tigons
 tike
 til
+tilak
 tile
 tiler
 tiling
@@ -7686,6 +7704,7 @@ utter
 uttering
 utterly
 uvea
+uveal
 uveas
 vac
 vadose
@@ -7693,7 +7712,11 @@ vague
 vaguer
 vail
 vair
+vale
 valor
+valval
+valve
+valved
 van
 vane
 vanes
@@ -7709,10 +7732,12 @@ vas
 vase
 vats
 vatu
+vaudeville
 vaunts
 vaus
 vaws
 vaxed
+veal
 vee
 veep
 veer
@@ -7728,6 +7753,7 @@ vein
 veiner
 veiners
 veins
+vela
 veld
 velds
 vena
@@ -7786,6 +7812,9 @@ vigneron
 vignerons
 vile
 viler
+vill
+villa
+villae
 vims
 vin
 vina
@@ -7820,6 +7849,8 @@ vitae
 vitta
 vittae
 vittle
+viva
+vive
 vlei
 vocal
 vocalise
@@ -7884,6 +7915,7 @@ wale
 wali
 walk
 wall
+walla
 wallas
 walnuts
 waltz
@@ -7913,12 +7945,16 @@ wauk
 wauked
 waul
 wave
+waved
 waves
 wavey
 waveys
 wavy
+weal
 wear
 wears
+weave
+weaved
 webs
 wed
 weds
@@ -7938,6 +7974,7 @@ weir
 weird
 weirs
 weka
+well
 wend
 wends
 wens
@@ -8126,6 +8163,7 @@ yulan
 yule
 yupon
 zas
+zeal
 zeda
 zeds
 zees
@@ -8134,6 +8172,7 @@ zendos
 zest
 zeta
 zetas
+zill
 zinc
 zinco
 zincos

@@ -2278,7 +2278,6 @@ aleurone
 aleuronic
 aleutian
 aleutians
-aleve
 alewife
 alexander
 alexanders
@@ -2416,6 +2415,7 @@ alkalinuria
 alkalise
 alkaliser
 alkalize
+alkalized
 alkalizer
 alkaloid
 alkaloidal
@@ -6403,7 +6403,6 @@ avirulent
 aviso
 avitaminosis
 avitaminotic
-avize
 avo
 avocado
 avocation
@@ -24602,6 +24601,7 @@ duel
 dueler
 duelist
 dueller
+duelli
 duellist
 duello
 duels
@@ -28322,7 +28322,6 @@ eyrir
 eyry
 eysenck
 ezechiel
-ezed
 ezekias
 ezekiel
 ezine
@@ -85795,11 +85794,9 @@ valis
 valise
 valium
 valkyrie
-valla
 vallecula
 valletta
 valley
-valli
 vallisneria
 valmy
 valois
@@ -85822,6 +85819,7 @@ valueless
 valuelessness
 valuer
 values
+valval
 valve
 valved
 valvelet
@@ -86458,7 +86456,6 @@ vetoers
 vetoes
 vets
 vetted
-veuve
 veves
 vex
 vexation
@@ -86623,7 +86620,6 @@ vigorously
 vigour
 viii
 viking
-vila
 vilde
 vile
 vilely
@@ -86633,7 +86629,9 @@ vilification
 vilifier
 vilify
 vilipend
+vill
 villa
+villae
 village
 villager
 villahermosa
@@ -86645,7 +86643,6 @@ villainousness
 villainy
 villard
 villas
-ville
 villein
 villeinage
 villi
@@ -86937,6 +86934,7 @@ vivas
 vivat
 vivax
 vivda
+vive
 viver
 viverra
 viverricula
@@ -87731,7 +87729,6 @@ waveguide
 wavelength
 wavelet
 wavelike
-wavell
 waver
 waverer
 wavering
@@ -87828,6 +87825,7 @@ weathervane
 weatherwoman
 weatherworn
 weave
+weaved
 weaver
 weaverbird
 weaving
@@ -89928,7 +89926,6 @@ zikurat
 zilas
 zilch
 zill
-zilla
 zillion
 zills
 zimbabwe
