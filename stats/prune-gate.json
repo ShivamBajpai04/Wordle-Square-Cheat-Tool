@@ -2,14 +2,19 @@
   "version": 1,
   "boards": {
     "classic": {
-      "pruneEnabled": true,
-      "observations": 3132,
-      "days": 92,
-      "firstObserved": "2026-09-07",
-      "lastObserved": "2026-12-08",
-      "lastContradiction": null,
-      "unlockedOn": "2026-09-13",
-      "relockedOn": null
+      "pruneEnabled": false,
+      "observations": 0,
+      "days": 0,
+      "firstObserved": null,
+      "lastObserved": "2026-12-09",
+      "lastContradiction": {
+        "date": "2026-12-09",
+        "words": [
+          "reno"
+        ]
+      },
+      "unlockedOn": null,
+      "relockedOn": "2026-12-09"
     },
     "mini": {
       "pruneEnabled": true,

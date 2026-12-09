@@ -21122,6 +21122,7 @@ deimos
 deinocheirus
 deinonychus
 deionize
+deionized
 deipnosophist
 deism
 deist
@@ -23823,6 +23824,7 @@ donetsk
 donetske
 dong
 donga
+donged
 dongle
 dongs
 donizetti
@@ -23835,6 +23837,7 @@ donna
 donnas
 donne
 donnean
+donned
 donnian
 donning
 donnish
@@ -25511,7 +25514,6 @@ einstein
 einsteinian
 einsteinium
 einthoven
-eiron
 eisegesis
 eisenhower
 eisenstaedt
@@ -26398,7 +26400,6 @@ enneagram
 ennoble
 ennoblement
 ennobling
-ennog
 ennui
 enoki
 enol
@@ -26646,7 +26647,6 @@ eolotropic
 eon
 eonian
 eonism
-eonni
 eons
 eoraptor
 eosin
@@ -28324,7 +28324,6 @@ eysenck
 ezechiel
 ezekias
 ezekiel
-ezine
 fab
 fabaceae
 fabbo
@@ -32365,6 +32364,7 @@ gendarme
 gendarmerie
 gendarmery
 gender
+gendering
 gene
 genealogic
 genealogical
@@ -32828,6 +32828,8 @@ ginkgophytina
 ginkgopsida
 ginks
 ginmill
+ginned
+ginner
 ginny
 gins
 ginsberg
@@ -33377,7 +33379,6 @@ godwit
 goebbels
 goels
 goer
-goering
 goers
 goes
 goest
@@ -33399,7 +33400,6 @@ gogh
 gogol
 gogos
 goidelic
-goier
 going
 goings
 goiter
@@ -33500,7 +33500,6 @@ gonioscopy
 gonium
 gonks
 gonna
-gonne
 gonococcus
 gonof
 gonorhynchidae
@@ -41129,6 +41128,8 @@ ironical
 ironically
 ironing
 ironist
+ironize
+ironized
 ironlike
 ironman
 ironmonger
@@ -41885,8 +41886,8 @@ jinja
 jink
 jinker
 jinks
+jinn
 jinnah
-jinne
 jinnee
 jinni
 jinns
@@ -53257,12 +53258,12 @@ nidation
 niddm
 nide
 nided
+nidering
 nides
 nidget
 nidi
 nidicolous
 nidifugous
-nidor
 nidularia
 nidulariaceae
 nidulariales
@@ -53568,7 +53569,6 @@ noil
 noils
 noily
 noir
-noire
 noirs
 noise
 noiseless
@@ -54023,7 +54023,6 @@ norge
 norgestrel
 nori
 noria
-norie
 norinyl
 noris
 norks
@@ -65824,10 +65823,12 @@ redo
 redock
 redocking
 redoes
+redoing
 redolence
 redolent
 redon
 redone
+redonned
 redos
 redouble
 redoubled
@@ -67808,7 +67809,6 @@ rodeo
 rodes
 rodgers
 rodhos
-rodin
 rodlike
 rodny
 rodolia
@@ -67930,7 +67930,6 @@ rondo
 roneograph
 rones
 ronin
-ronne
 rontgen
 ronuk
 roo
@@ -87993,6 +87992,7 @@ wencher
 wend
 wends
 wenge
+wennier
 wenny
 wens
 wents
@@ -89866,7 +89866,6 @@ zendos
 zenerdiode
 zenith
 zenithal
-zeno
 zeolite
 zeomorphi
 zep
