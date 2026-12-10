@@ -7889,7 +7889,6 @@ bedtime
 bedu
 beduin
 bedwetter
-bedye
 bee
 beebalm
 beebread
@@ -8329,7 +8328,7 @@ bernhardt
 bernini
 bernoulli
 bernstein
-berob
+berobed
 beroe
 berra
 berretta
@@ -9334,6 +9333,7 @@ blether
 bletia
 bletilla
 blets
+blew
 blewits
 bleys
 blida
@@ -10054,8 +10054,8 @@ borassus
 borate
 borated
 borax
-borde
 bordeaux
+bordel
 bordelaise
 bordello
 border
@@ -10347,7 +10347,6 @@ boyar
 boyars
 boyau
 boycott
-boyed
 boyey
 boyfriend
 boyfs
@@ -11720,7 +11719,6 @@ bwana
 bwazi
 byblos
 bycatch
-byded
 bydes
 bydgoszcz
 bye
@@ -15709,6 +15707,7 @@ cloaked
 cloakmaker
 cloakroom
 clobber
+clobbered
 clochard
 cloche
 clock
@@ -15824,7 +15823,7 @@ clownlike
 clowns
 clows
 cloy
-cloye
+cloyed
 cloying
 cloyingly
 cloys
@@ -20607,8 +20606,6 @@ debauched
 debauchee
 debaucher
 debauchery
-debby
-debel
 debenture
 debes
 debile
@@ -23916,7 +23913,6 @@ dorad
 dorado
 dorbeetle
 dore
-doree
 dores
 dorian
 doriden
@@ -24309,6 +24305,7 @@ dreary
 dreck
 dredge
 dredger
+dree
 dreed
 dreer
 drees
@@ -24338,7 +24335,6 @@ dressmaking
 dressy
 drest
 drew
-drey
 dreyfus
 dreys
 drib
@@ -45840,7 +45836,10 @@ lobar
 lobata
 lobate
 lobated
+lobbed
+lobber
 lobby
+lobbyer
 lobbyism
 lobbyist
 lobe
@@ -45960,7 +45959,6 @@ lodgment
 lodicule
 lodine
 lodz
-loeb
 loess
 loesses
 loestrin
@@ -65881,6 +65879,7 @@ reecho
 reechoing
 reed
 reedbird
+reeded
 reedit
 reedlike
 reedmace
@@ -87846,6 +87845,7 @@ wecht
 wecks
 wed
 wedded
+wedder
 wedding
 wedel
 wedge
@@ -89467,7 +89467,6 @@ yecch
 yech
 yechs
 yechy
-yeddo
 yedes
 yeeds
 yeeek
