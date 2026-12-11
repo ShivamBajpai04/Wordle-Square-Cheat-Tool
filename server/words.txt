@@ -8153,7 +8153,6 @@ beltlike
 belts
 beltway
 beluga
-belve
 belvedere
 bema
 bemas
@@ -8449,6 +8448,11 @@ betwixt
 bevan
 bevatron
 bevel
+beveler
+bevelers
+beveller
+bevellers
+bevels
 beverage
 beveridge
 bevin
@@ -10109,8 +10113,6 @@ borty
 bortz
 borzoi
 bos
-bosc
-bosch
 boselaphus
 bosey
 bosh
@@ -14343,7 +14345,6 @@ checksum
 checkup
 cheddar
 chedi
-cheeb
 cheek
 cheekbone
 cheekily
@@ -14380,7 +14381,6 @@ cheesing
 cheesy
 cheet
 cheetah
-cheever
 cheewink
 chef
 chefs
@@ -15608,7 +15608,6 @@ clerkship
 clethra
 clethraceae
 clethrionomys
-cleve
 cleveland
 clever
 cleverly
@@ -25347,7 +25346,6 @@ eerie
 eerily
 eeriness
 eery
-eever
 eevns
 eew
 eff
@@ -25733,6 +25731,7 @@ elliptic
 elliptical
 ellipticity
 ellison
+ells
 ellsworth
 ellul
 ellwand
@@ -25786,6 +25785,7 @@ elution
 elvan
 elven
 elver
+elvers
 elves
 elvis
 elvish
@@ -27636,6 +27636,7 @@ evolutionary
 evolutionism
 evolutionist
 evolve
+evulse
 ewe
 ewenki
 ewer
@@ -36023,6 +36024,7 @@ hellenistic
 hellenistical
 heller
 helleri
+hellers
 hellespont
 hellfire
 hellgrammite
@@ -36471,7 +36473,6 @@ heugh
 heulandite
 heuristic
 hevea
-hevel
 hevesy
 hew
 hewed
@@ -41922,7 +41923,6 @@ jobber
 jobbery
 jobcentre
 jobed
-jobes
 jobholder
 jobless
 jocasta
@@ -41945,6 +41945,7 @@ jocundity
 jodhpur
 jodhpurs
 joe
+joes
 joewood
 joeys
 joffre
@@ -45013,6 +45014,7 @@ levantine
 levas
 levator
 levee
+levees
 level
 leveler
 levelheaded
@@ -45025,7 +45027,7 @@ lever
 leverage
 leveraging
 leveret
-leves
+levers
 leviathan
 levin
 levirate
@@ -46674,6 +46676,7 @@ luv
 luvaridae
 luvarus
 luvian
+luvs
 luvvy
 luwian
 lux
@@ -66273,6 +66276,7 @@ relevance
 relevancy
 relevant
 relevantly
+releve
 reliability
 reliable
 reliableness
@@ -71565,6 +71569,7 @@ sheeting
 sheetlike
 sheetrock
 sheets
+sheeve
 sheffield
 shegetz
 sheik
@@ -86125,11 +86130,9 @@ velcro
 veld
 velds
 veldt
-veles
 velleity
 vellicate
 vellication
-vells
 vellum
 velocipede
 velociraptor
@@ -88276,6 +88279,7 @@ whizzbang
 who
 whoas
 whodunit
+whoever
 whole
 wholehearted
 wholeheartedly
@@ -88316,6 +88320,7 @@ whorlywort
 whort
 whortleberry
 whose
+whosever
 whoso
 whows
 whump

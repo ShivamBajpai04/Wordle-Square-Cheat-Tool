@@ -615,7 +615,10 @@ begs
 behoof
 beigy
 bel
+belch
 belie
+bell
+belle
 bels
 bema
 bend
@@ -639,6 +642,12 @@ betray
 betrayal
 betrayals
 bets
+bevel
+beveler
+bevelers
+beveller
+bevellers
+bevels
 bevy
 beys
 bialy
@@ -787,6 +796,7 @@ borks
 born
 borne
 bort
+bosh
 bosk
 bosks
 boss
@@ -1164,6 +1174,7 @@ cleek
 clef
 cleg
 clepe
+clever
 clew
 climate
 clime
@@ -2034,6 +2045,7 @@ elite
 elites
 elk
 ell
+ells
 elm
 elms
 elmy
@@ -2044,6 +2056,9 @@ eluent
 elusory
 elute
 eluting
+elver
+elvers
+elves
 email
 eme
 emend
@@ -2191,6 +2206,7 @@ evite
 eviting
 evoke
 evoked
+evulse
 ewe
 ewes
 exact
@@ -2981,11 +2997,15 @@ heigh
 heil
 heir
 held
+hell
+heller
+hellers
 helm
 helms
 helo
 helos
 help
+helve
 hem
 hematal
 hematic
@@ -3417,6 +3437,7 @@ jays
 jedi
 jeer
 jees
+jell
 jess
 jest
 jet
@@ -3435,6 +3456,7 @@ jives
 jivey
 jivy
 joe
+joes
 jogs
 join
 joint
@@ -3442,6 +3464,7 @@ joints
 joist
 jolt
 jolted
+josh
 joss
 josses
 jot
@@ -3816,6 +3839,12 @@ leucin
 leud
 leukotomy
 leva
+levee
+levees
+level
+levels
+lever
+levers
 levin
 levo
 levs
@@ -4079,6 +4108,7 @@ lutein
 luteins
 luting
 lutz
+luvs
 lux
 luxe
 luxes
@@ -4923,6 +4953,7 @@ obole
 oboles
 oboli
 obols
+obverse
 oca
 ocas
 ocean
@@ -5905,6 +5936,7 @@ relax
 releases
 relent
 relet
+releve
 relic
 relict
 relies
@@ -5993,12 +6025,15 @@ reuse
 reused
 reuses
 rev
+revel
+revels
 revisor
 revoke
 revoked
 revote
 revotes
 revs
+revue
 revues
 rewon
 rez
@@ -6427,6 +6462,7 @@ selfish
 selfs
 sell
 selle
+seller
 selles
 sels
 seme
@@ -6490,6 +6526,7 @@ sets
 setup
 sev
 seven
+sever
 severs
 sevs
 sew
@@ -6526,7 +6563,12 @@ sheer
 sheered
 sheerer
 sheeter
+sheeve
 shelf
+shell
+sheller
+shelve
+shelver
 shen
 shent
 shereef
@@ -6690,6 +6732,7 @@ slay
 sled
 sleep
 sleeps
+sleeve
 slid
 slier
 slily
@@ -7847,6 +7890,7 @@ veritas
 vermian
 vermuth
 vermuths
+verse
 verset
 verso
 verste
@@ -8091,6 +8135,9 @@ whit
 white
 whiter
 who
+whoever
+whose
+whosever
 whup
 whys
 wide
