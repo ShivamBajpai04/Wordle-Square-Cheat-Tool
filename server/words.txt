@@ -5890,6 +5890,7 @@ atonement
 atonia
 atonic
 atonicity
+atonics
 atony
 atop
 atopies
@@ -12431,6 +12432,7 @@ canicular
 canicule
 canid
 canidae
+canids
 canine
 caning
 canistel
@@ -16464,6 +16466,7 @@ colpoxerosis
 cols
 colt
 coltan
+coltans
 colter
 coltish
 colts
@@ -17248,6 +17251,7 @@ coni
 conic
 conical
 conically
+conics
 conidiophore
 conidiospore
 conidium
@@ -18328,6 +18332,7 @@ cot
 cotacachi
 cotan
 cotangent
+cotans
 cotch
 cote
 coted
@@ -20202,6 +20207,7 @@ dalmatia
 dalmatian
 dals
 dalton
+daltonic
 daltonism
 dam
 dama
@@ -20297,7 +20303,6 @@ danio
 danish
 dank
 dankness
-danks
 danmark
 dans
 danseur
@@ -20305,7 +20310,6 @@ danseuse
 dante
 dantean
 dantesque
-danton
 dants
 danube
 danzig
@@ -38524,7 +38528,6 @@ ictonyx
 ictus
 icy
 idahoan
-idant
 iddah
 iddat
 iddm
@@ -39318,6 +39321,7 @@ incalescence
 incandesce
 incandescence
 incandescent
+incant
 incantation
 incapability
 incapable
@@ -43772,7 +43776,6 @@ ladened
 lader
 lades
 ladies
-ladin
 lading
 ladino
 ladle
@@ -44055,7 +44058,6 @@ laniidae
 lanius
 lank
 lankiness
-lanks
 lanky
 lanolin
 lanoxin
@@ -52252,7 +52254,6 @@ nahum
 naiad
 naiadaceae
 naiadales
-naids
 naif
 naifs
 naiki
@@ -52351,7 +52352,6 @@ nanticoke
 nantua
 nantucket
 nanty
-nanus
 naoi
 naos
 nap
@@ -60369,7 +60369,6 @@ planate
 planation
 planchet
 planchette
-planck
 plane
 planed
 planeness
@@ -60388,6 +60387,7 @@ planh
 planimeter
 plank
 planking
+planks
 plankton
 planktonic
 planless
@@ -60488,7 +60488,6 @@ platitudinal
 platitudinarian
 platitudinize
 platitudinous
-plato
 platonic
 platonism
 platonist
@@ -78477,7 +78476,6 @@ tannish
 tannoy
 tanoan
 tans
-tansu
 tansy
 tantalise
 tantaliser
@@ -80669,6 +80667,7 @@ tokyo
 tola
 tolan
 tolane
+tolans
 tolar
 tolas
 tolazamide
@@ -83260,6 +83259,7 @@ unci
 uncia
 unciae
 uncial
+uncinal
 uncivil
 uncivilised
 uncivilized
@@ -85555,7 +85555,6 @@ usance
 usbeg
 usbek
 uscb
-usda
 use
 useable
 useableness

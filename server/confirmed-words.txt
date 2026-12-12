@@ -136,6 +136,7 @@ ahs
 aid
 aide
 aidmen
+aids
 ail
 ailing
 ails
@@ -311,6 +312,7 @@ anis
 anise
 anises
 ankh
+ankus
 anna
 annunciation
 anoa
@@ -459,6 +461,7 @@ atom
 atoned
 atonia
 atonic
+atonics
 atop
 atopies
 atria
@@ -923,6 +926,7 @@ cager
 cagier
 caging
 caid
+caids
 cain
 caky
 cal
@@ -959,6 +963,7 @@ caner
 caners
 canes
 canid
+canids
 canine
 caning
 canna
@@ -969,6 +974,7 @@ cans
 canst
 cant
 canto
+canton
 canyon
 cap
 cape
@@ -1209,6 +1215,7 @@ clueing
 clung
 clutter
 cluttering
+cnida
 coach
 coachload
 coachloads
@@ -1267,6 +1274,8 @@ colog
 colon
 cols
 colt
+coltan
+coltans
 colter
 colure
 coly
@@ -1309,6 +1318,7 @@ confusedness
 conge
 coni
 conic
+conics
 conies
 conin
 conine
@@ -1359,6 +1369,8 @@ cors
 cory
 coss
 cot
+cotan
+cotans
 cote
 coted
 cots
@@ -1518,6 +1530,8 @@ dal
 dale
 dalles
 dals
+dalton
+daltonic
 dam
 dame
 dames
@@ -1678,6 +1692,7 @@ dextrously
 dexy
 dey
 deys
+dial
 diazo
 dib
 dice
@@ -3305,6 +3320,7 @@ imply
 imps
 inarm
 inarms
+incant
 incase
 incel
 incident
@@ -3576,6 +3592,9 @@ kin
 kina
 kinas
 kinase
+kind
+kinda
+kinds
 kine
 kines
 king
@@ -3653,6 +3672,7 @@ lacier
 lacing
 lacings
 lack
+laconic
 lacs
 lactam
 lactitol
@@ -3662,6 +3682,7 @@ lad
 lade
 laded
 laden
+ladino
 ladron
 lads
 lady
@@ -3670,6 +3691,7 @@ lah
 lahs
 laic
 laics
+laid
 lain
 lair
 lairs
@@ -3955,6 +3977,7 @@ loaf
 loam
 loamy
 loan
+loans
 loath
 loathe
 loathes
@@ -4762,6 +4785,7 @@ nicer
 nick
 nicker
 nicol
+nidal
 nide
 nided
 nidering
@@ -5471,10 +5495,19 @@ piths
 pitier
 pits
 pity
+plaid
+plaids
+plain
 plan
+plank
+planks
+plankton
+planktonic
 plans
 plant
 plash
+plat
+platonic
 play
 playa
 plea
@@ -7062,6 +7095,7 @@ sumo
 sums
 sumy
 sun
+sundial
 sung
 sunk
 sunlit
@@ -7069,6 +7103,7 @@ sunn
 sunned
 sunrise
 suns
+suntan
 sup
 supe
 super
@@ -7157,6 +7192,7 @@ tali
 tall
 talls
 tally
+talon
 tam
 tamarau
 tame
@@ -7172,6 +7208,7 @@ tangy
 tank
 tankas
 tanker
+tanks
 tannic
 tans
 tao
@@ -7453,6 +7490,7 @@ toits
 tola
 tolan
 tolane
+tolans
 told
 tole
 toll
@@ -7468,9 +7506,11 @@ tome
 toms
 ton
 tonal
+tondi
 tone
 tong
 tonic
+tonics
 tonier
 tonlet
 tons
@@ -7707,6 +7747,8 @@ unbiased
 unci
 uncia
 unciae
+uncial
+uncinal
 uncle
 unclear
 unclearly
