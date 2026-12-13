@@ -706,6 +706,7 @@ bish
 bisk
 bisks
 bister
+bistro
 bite
 bites
 biting
@@ -834,6 +835,7 @@ bree
 brie
 brier
 brin
+bris
 bro
 bromin
 bromins
@@ -2393,7 +2395,10 @@ fiancee
 fiances
 fiar
 fiat
+fiber
+fibers
 fibs
+fibster
 fice
 fico
 fie
@@ -2427,7 +2432,9 @@ finito
 fino
 fins
 firman
+firs
 fish
+fisher
 fishes
 fishless
 fist
@@ -2519,7 +2526,9 @@ frap
 frat
 freers
 frere
+fresh
 fret
+frets
 frig
 frisks
 frit
@@ -5170,6 +5179,7 @@ ouds
 ought
 ouph
 ouphe
+ouphes
 ouphs
 ours
 ousel
@@ -5182,6 +5192,8 @@ outcompeted
 outearn
 outearns
 outed
+outer
+outers
 outie
 outkeep
 outlearn
@@ -5391,6 +5403,7 @@ pes
 peso
 pest
 pestle
+pesto
 pests
 pet
 petard
@@ -5420,6 +5433,7 @@ phony
 phos
 pht
 phut
+phuts
 pia
 pial
 pian
@@ -6073,6 +6087,7 @@ rez
 rezes
 rhea
 rheas
+rhetor
 rhino
 rhizoid
 rho
@@ -6082,6 +6097,7 @@ rial
 rials
 rias
 rib
+ribes
 ribs
 rice
 riced
@@ -6235,8 +6251,15 @@ rotte
 roue
 roues
 roup
+roupet
 rouse
 roused
+rout
+route
+router
+routers
+routes
+routs
 rove
 rover
 roves
@@ -6725,6 +6748,7 @@ sis
 sisal
 sisals
 sises
+sister
 sit
 sitcom
 site
@@ -7037,6 +7061,7 @@ stop
 story
 stot
 stotin
+stoup
 stow
 streps
 strew
@@ -7598,6 +7623,8 @@ trets
 trey
 treyf
 triacs
+tribe
+tribes
 trier
 triers
 tries
@@ -7640,6 +7667,10 @@ trots
 trotyl
 trotyls
 trou
+troupe
+trouper
+troupers
+troupes
 trow
 trowel
 troy
@@ -8040,6 +8071,10 @@ volt
 volts
 voluminous
 voluminously
+vote
+voter
+voters
+votes
 vower
 vowers
 voyage
@@ -8242,6 +8277,7 @@ wove
 wrang
 wrap
 wren
+wrest
 wrier
 writ
 write

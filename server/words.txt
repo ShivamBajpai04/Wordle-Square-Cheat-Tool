@@ -10831,7 +10831,6 @@ bris
 brisance
 brisant
 brisbane
-brise
 brisk
 brisken
 brisket
@@ -29337,6 +29336,7 @@ fibrosity
 fibrous
 fibrousness
 fibs
+fibster
 fibula
 fice
 fices
@@ -29692,6 +29692,7 @@ firn
 firni
 firns
 firry
+firs
 first
 firstborn
 firsthand
@@ -37683,7 +37684,6 @@ hudud
 hue
 hued
 hueless
-huers
 hues
 huff
 huffed
@@ -56086,6 +56086,7 @@ ounces
 oundy
 ouph
 ouphe
+ouphes
 ouphs
 our
 ouranopithecus
@@ -56144,6 +56145,7 @@ outed
 outer
 outercourse
 outermost
+outers
 outerwear
 outface
 outfall
@@ -58718,7 +58720,6 @@ perform
 performance
 performer
 performing
-perfs
 perfume
 perfumed
 perfumer
@@ -59117,7 +59118,6 @@ petrarca
 petrarch
 petre
 petrel
-petri
 petrifaction
 petrification
 petrify
@@ -63610,7 +63610,6 @@ puerility
 puerpera
 puerperal
 puerperium
-puers
 puff
 puffa
 puffball
@@ -63966,7 +63965,6 @@ put
 putamen
 putative
 putdownable
-puter
 putoff
 puton
 putos
@@ -66855,7 +66853,6 @@ restiveness
 restless
 restlessly
 restlessness
-resto
 restock
 restoration
 restorative
@@ -67217,6 +67214,7 @@ rheology
 rheometer
 rheostat
 rhesus
+rhetor
 rhetoric
 rhetorical
 rhetorically
@@ -67825,7 +67823,6 @@ roentgenogram
 roentgenographic
 roentgenography
 roentgenoscope
-roers
 roes
 rofecoxib
 rogaine
@@ -68167,6 +68164,7 @@ roundtable
 roundup
 roundworm
 roup
+roupet
 roups
 roupy
 rouse
@@ -68182,6 +68180,7 @@ route
 routed
 routemarch
 router
+routers
 routes
 routh
 routine
@@ -75927,7 +75926,6 @@ stodge
 stodgily
 stodginess
 stodgy
-stoep
 stogie
 stogs
 stogy
@@ -78962,7 +78960,6 @@ tegus
 tehee
 teheran
 tehran
-tehrs
 teiid
 teiidae
 teils
@@ -79312,7 +79309,6 @@ teres
 teresa
 tereshkova
 terete
-terfs
 terga
 tergiversate
 tergiversation
@@ -81733,7 +81729,6 @@ tribonema
 tribonemaceae
 tribromoethanol
 tribromomethane
-tribs
 tribulate
 tribulation
 tribulus
@@ -82101,6 +82096,8 @@ trounce
 trouncing
 troupe
 trouper
+troupers
+troupes
 trouser
 trousered
 trousering
