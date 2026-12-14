@@ -2046,8 +2046,10 @@ ekes
 eking
 ekka
 elain
+elains
 elan
 eland
+elans
 elate
 elater
 eld
@@ -2207,6 +2209,7 @@ etuis
 etyma
 eurekas
 euro
+euros
 even
 evened
 event
@@ -3419,6 +3422,7 @@ ironize
 ironized
 irons
 irony
+irritancies
 isba
 island
 islands
@@ -3785,6 +3789,8 @@ lavs
 law
 lax
 lay
+layin
+layins
 layman
 laymen
 lays
@@ -4680,6 +4686,7 @@ nah
 naif
 nail
 nails
+nairu
 naive
 naively
 nala
@@ -5148,6 +5155,7 @@ organdy
 organic
 orgs
 orgy
+oriel
 orle
 orles
 orlon
@@ -5166,6 +5174,7 @@ oryx
 osar
 ose
 oses
+osier
 osmium
 ossa
 ossicle
@@ -5181,6 +5190,7 @@ ouph
 ouphe
 ouphes
 ouphs
+ourie
 ours
 ousel
 ousels
@@ -6039,10 +6049,13 @@ resend
 reses
 resh
 resin
+resinate
+resiny
 resit
 resize
 resod
 resods
+resort
 rest
 restive
 restrive
@@ -6169,6 +6182,7 @@ roam
 roamed
 roams
 roan
+roans
 roar
 rob
 robe
@@ -6231,6 +6245,9 @@ rose
 rosed
 roset
 roshi
+rosier
+rosin
+rosiny
 rostra
 rosy
 rot
@@ -6563,6 +6580,9 @@ sere
 seres
 serf
 serge
+serial
+seriate
+seriately
 series
 serin
 sering
@@ -6865,6 +6885,7 @@ snot
 snottier
 snow
 snug
+snye
 soap
 soaper
 soapers
@@ -6957,6 +6978,8 @@ sori
 sorn
 sorned
 sort
+sorta
+sortal
 sorted
 sortie
 sos
@@ -6973,6 +6996,7 @@ souping
 soups
 soupspoon
 soupspoons
+sour
 sous
 souse
 souser
@@ -7414,6 +7438,7 @@ thought
 thro
 thru
 tian
+tians
 tibias
 tic
 tical
@@ -7623,6 +7648,7 @@ trets
 trey
 treyf
 triacs
+trial
 tribe
 tribes
 trier
@@ -7640,6 +7666,8 @@ trimly
 trio
 triode
 triol
+trios
+triose
 trip
 tripe
 triple
@@ -7868,6 +7896,7 @@ urease
 ureases
 uredo
 ureic
+urial
 uric
 urinate
 urinates
@@ -8313,6 +8342,7 @@ yawp
 yays
 yea
 yean
+yeans
 yeas
 yech
 yechs

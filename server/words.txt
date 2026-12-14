@@ -15131,7 +15131,6 @@ chytridiaceae
 chytridiales
 chytridiomycetes
 ciao
-ciaos
 ciardi
 cibol
 cibotium
@@ -25545,6 +25544,7 @@ elaeocarpaceae
 elaeocarpus
 elagatis
 elain
+elains
 elamite
 elamitic
 elan
@@ -41219,6 +41219,7 @@ irrigation
 irritability
 irritable
 irritably
+irritancies
 irritant
 irritate
 irritated
@@ -41277,7 +41278,6 @@ ismaili
 ismailian
 ismailism
 isms
-isnae
 isoagglutination
 isoagglutinin
 isoagglutinogen
@@ -44452,6 +44452,7 @@ layers
 layette
 layin
 laying
+layins
 layman
 laymen
 layoff
@@ -44527,7 +44528,6 @@ leaning
 leanness
 leans
 leant
-leany
 leap
 leaped
 leaper
@@ -68039,10 +68039,12 @@ roshi
 rosicrucian
 rosicrucianism
 rosidae
+rosier
 rosilla
 rosin
 rosiness
 rosinweed
+rosiny
 rosit
 rosita
 rosmarinus
@@ -71059,6 +71061,8 @@ serialism
 serialization
 serialize
 serially
+seriate
+seriately
 seriatim
 seric
 sericeous
@@ -73557,6 +73561,7 @@ snugly
 snugness
 snugs
 snush
+snye
 snyes
 soak
 soakage
@@ -74076,6 +74081,7 @@ sorry
 sorrys
 sort
 sorta
+sortal
 sorted
 sorter
 sortie
