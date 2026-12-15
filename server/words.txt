@@ -5015,7 +5015,6 @@ arid
 aridity
 aridness
 arie
-aries
 arietta
 aright
 ariidae
@@ -5168,6 +5167,7 @@ arrant
 arras
 array
 arrayed
+arrear
 arrears
 arrest
 arrester
@@ -7080,6 +7080,7 @@ bambusa
 bambuseae
 bamma
 bammy
+bams
 ban
 banak
 banal
@@ -7331,6 +7332,8 @@ barm
 barmaid
 barman
 barmbrack
+barmen
+barmie
 barms
 barmy
 barn
@@ -7370,12 +7373,12 @@ barosaurus
 barouche
 barps
 barque
-barra
 barrack
 barracking
 barracouta
 barracuda
 barrage
+barrages
 barramundi
 barranquilla
 barrater
@@ -7392,13 +7395,13 @@ barrelled
 barrels
 barren
 barrenness
+barrens
 barrenwort
 barrette
 barretter
 barricade
 barricaded
 barricado
-barrie
 barrier
 barring
 barrio
@@ -10498,7 +10501,6 @@ bramante
 bramble
 brambling
 brambly
-brame
 bramidae
 bran
 branch
@@ -10638,6 +10640,7 @@ breakthrough
 breakup
 breakwater
 bream
+breams
 breast
 breastbone
 breasted
@@ -11022,6 +11025,7 @@ browse
 browser
 browsing
 brr
+brrr
 bru
 bruce
 brucella
@@ -29084,6 +29088,7 @@ femme
 femmy
 femoral
 femoris
+fems
 femtochemistry
 femtometer
 femtometre
@@ -32344,6 +32349,7 @@ gemfibrozil
 geminate
 gemination
 gemma
+gemmae
 gemmation
 gemmed
 gemmiferous
@@ -32615,7 +32621,6 @@ gerund
 gerundial
 geryon
 gesell
-gesner
 gesneria
 gesneriaceae
 gesneriad
@@ -33782,6 +33787,7 @@ grammatically
 grammatolatry
 grammatophyllum
 gramme
+grammes
 gramophone
 gramp
 grampa
@@ -34059,6 +34065,8 @@ gregorian
 gregory
 greisen
 gremlin
+gremmie
+gremmies
 grenada
 grenade
 grenadian
@@ -34092,6 +34100,7 @@ gridiron
 gridlock
 grids
 grief
+griefs
 grievance
 grieve
 griever
@@ -34119,8 +34128,10 @@ grillwork
 grim
 grimace
 grime
+grimes
 griminess
 grimly
+grimmer
 grimness
 grimoire
 grimy
@@ -38859,6 +38870,8 @@ immensely
 immenseness
 immensity
 immensurable
+immerge
+immerges
 immerse
 immersion
 immew
@@ -47883,6 +47896,7 @@ margasivsa
 margate
 margay
 marge
+marges
 margin
 marginal
 marginalia
@@ -47974,7 +47988,6 @@ marmorean
 marmoset
 marmot
 marmota
-marms
 marocain
 maron
 maroon
@@ -47993,11 +48006,12 @@ marrakech
 marrakesh
 marrano
 marred
-marri
 marriage
 marriageability
 marriageable
+marriages
 married
+marries
 marrow
 marrowbone
 marrubium
@@ -49102,6 +49116,7 @@ merge
 merged
 mergenthaler
 merger
+merges
 merginae
 merging
 mergus
@@ -49187,7 +49202,6 @@ meshy
 mesia
 mesial
 mesic
-mesmer
 mesmeric
 mesmerise
 mesmerised
@@ -49716,7 +49730,6 @@ might
 mightily
 mightiness
 mighty
-migma
 mignon
 mignonette
 migraine
@@ -50069,6 +50082,7 @@ miracle
 miraculous
 miraculously
 mirage
+mirages
 mirah
 mirasol
 mirch
@@ -51451,7 +51465,6 @@ mozzarella
 mpeg
 mpret
 mrads
-mrem
 msasa
 mtepe
 muadhdhin
@@ -52930,7 +52943,6 @@ nepotist
 neptune
 neptunism
 neptunium
-neram
 nerd
 nerds
 nerdy
@@ -64788,6 +64800,7 @@ ragi
 raging
 ragis
 raglan
+ragmen
 ragnarok
 ragout
 ragpicker
@@ -64956,7 +64969,6 @@ rampion
 ramps
 ramrod
 rams
-ramse
 ramses
 ramsh
 ramshackle
@@ -66339,6 +66351,8 @@ remark
 remarkable
 remarkably
 remarriage
+remarriages
+remarries
 remarry
 rematch
 rembrandt
@@ -67447,7 +67461,6 @@ riel
 riels
 riemann
 riemannian
-riems
 riesling
 riesman
 rieve
@@ -67546,6 +67559,7 @@ rimes
 riming
 rimless
 rimmed
+rimmer
 rimon
 rimose
 rimple
@@ -70579,7 +70593,6 @@ seethe
 seething
 seg
 segal
-segar
 segas
 segment
 segmental
