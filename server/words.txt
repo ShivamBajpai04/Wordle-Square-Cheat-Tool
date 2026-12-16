@@ -13843,6 +13843,7 @@ cereus
 ceria
 ceric
 ceriman
+cering
 cerise
 cerium
 cerivastatin
@@ -14562,6 +14563,8 @@ chicot
 chics
 chid
 chide
+chider
+chiders
 chiding
 chief
 chiefly
@@ -14720,6 +14723,7 @@ chiropractor
 chiroptera
 chiropteran
 chirp
+chirped
 chirpily
 chirpiness
 chirpy
@@ -14757,7 +14761,6 @@ chivalry
 chivaree
 chive
 chives
-chivs
 chivvy
 chivy
 chiwere
@@ -15159,6 +15162,7 @@ ciconiiformes
 cicuta
 cider
 ciderpress
+ciders
 ciels
 cig
 cigar
@@ -16106,6 +16110,8 @@ codein
 codeine
 coden
 coder
+coderiving
+coders
 codes
 codetalker
 codex
@@ -16120,6 +16126,7 @@ coding
 codling
 codon
 codpiece
+codriving
 cods
 codswallop
 coed
@@ -21522,7 +21529,6 @@ denunciation
 denunciative
 denunciatory
 deny
-deoch
 deodar
 deodorant
 deodorise
@@ -21640,6 +21646,7 @@ depressurize
 deprivation
 deprive
 deprived
+depriving
 deps
 depth
 depths
@@ -22305,6 +22312,7 @@ diced
 dicentra
 dicer
 diceros
+dicers
 dices
 dicey
 dichloride
@@ -24348,7 +24356,6 @@ dribbler
 dribbling
 driblet
 dribs
-drice
 dried
 drier
 dries
@@ -25145,6 +25152,8 @@ eches
 echidna
 echidnophaga
 echinacea
+eching
+echini
 echinocactus
 echinocereus
 echinochloa
@@ -26853,7 +26862,6 @@ epopt
 epos
 epoxy
 eppie
-epris
 epsilon
 epstein
 eptatretus
@@ -30341,6 +30349,7 @@ focalise
 focalization
 focalize
 focally
+foci
 focus
 focused
 focusing
@@ -36568,6 +36577,7 @@ hideously
 hideousness
 hideout
 hider
+hiders
 hides
 hiding
 hidrosis
@@ -36850,6 +36860,7 @@ hitwoman
 hive
 hived
 hives
+hiving
 hizballah
 hizbollah
 hizbullah
@@ -38481,7 +38492,6 @@ icelandicness
 iceman
 icemen
 icepick
-icers
 ices
 icetray
 icewoman
@@ -53234,7 +53244,6 @@ nicandra
 nicaragua
 nicaraguan
 nice
-niced
 nicely
 nicene
 niceness
@@ -58190,6 +58199,7 @@ peccadillo
 peccant
 peccary
 pech
+peching
 pechs
 peck
 pecked
@@ -62060,6 +62070,7 @@ precis
 precise
 precisely
 preciseness
+precising
 precision
 preclinical
 preclude
@@ -62070,6 +62081,7 @@ precocious
 precociously
 precociousness
 precocity
+precoding
 precognition
 precognitive
 preconceive
@@ -62576,6 +62588,7 @@ priorship
 priory
 priscoan
 prise
+prising
 prism
 prismatic
 prismatoid
@@ -62608,7 +62621,6 @@ privet
 privilege
 privileged
 privily
-privine
 privy
 prize
 prized
@@ -67694,6 +67706,7 @@ riveting
 rivetter
 riviera
 rivina
+riving
 rivos
 rivulet
 rivulus
@@ -72161,7 +72174,6 @@ sidekick
 sidelight
 sideline
 sidelong
-sider
 sidereal
 siderite
 sideritis
@@ -86209,7 +86221,6 @@ vengeful
 vengefully
 vengefulness
 venial
-venice
 venin
 venipuncture
 venire
@@ -86760,7 +86771,6 @@ viral
 viramune
 virazole
 virchow
-vired
 viremia
 vireo
 vireonidae
@@ -86859,6 +86869,7 @@ visibleness
 visibles
 visibly
 visigoth
+vising
 vision
 visionariness
 visionary

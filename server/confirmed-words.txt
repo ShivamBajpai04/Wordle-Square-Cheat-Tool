@@ -1068,6 +1068,7 @@ ceder
 cedes
 cedi
 ceding
+cedis
 cee
 cees
 ceil
@@ -1092,6 +1093,7 @@ cered
 ceres
 ceria
 ceric
+cering
 cero
 cert
 certs
@@ -1145,11 +1147,19 @@ chemo
 chi
 chia
 chid
+chide
+chider
+chiders
 chime
 chimed
 chimes
 chimp
+chin
+chine
+ching
 chip
+chirp
+chirped
 chis
 choc
 cholo
@@ -1160,6 +1170,7 @@ chose
 chosen
 ciao
 cider
+ciders
 cig
 cigar
 cimex
@@ -1258,7 +1269,11 @@ coded
 codein
 coden
 coder
+coderiving
+coders
 codes
+coding
+codriving
 cods
 coed
 coeds
@@ -1404,6 +1419,7 @@ coupe
 couped
 cove
 coved
+coven
 cover
 covid
 covids
@@ -1673,9 +1689,11 @@ dense
 dent
 deny
 dep
+depriving
 deps
 depute
 dere
+deriving
 derm
 derma
 desalt
@@ -1719,6 +1737,7 @@ diazo
 dib
 dice
 dicer
+dicers
 dices
 dick
 didie
@@ -1781,6 +1800,8 @@ dives
 divide
 divided
 divides
+divine
+diving
 divot
 dizen
 doat
@@ -1801,6 +1822,7 @@ dodged
 dodges
 doe
 doer
+doers
 does
 doest
 dog
@@ -1888,6 +1910,7 @@ douse
 douses
 dout
 dove
+doven
 doves
 dow
 dowie
@@ -1915,6 +1938,7 @@ drive
 drives
 driveshaft
 driveshafts
+driving
 droits
 droll
 dromon
@@ -2018,6 +2042,8 @@ eaved
 ebbs
 ebon
 eche
+eching
+echini
 echo
 echos
 eclat
@@ -2511,6 +2537,7 @@ flux
 fly
 flyman
 foal
+foci
 foetors
 foh
 fohn
@@ -3123,6 +3150,7 @@ hid
 hide
 hided
 hider
+hiders
 hides
 hie
 hied
@@ -3167,6 +3195,7 @@ hits
 hive
 hived
 hives
+hiving
 hoagie
 hoar
 hoars
@@ -4847,6 +4876,7 @@ nicads
 nice
 nicely
 nicer
+niche
 nick
 nicker
 nicol
@@ -5394,6 +5424,7 @@ pearter
 peat
 pec
 pech
+peching
 pechs
 peck
 pecked
@@ -5450,6 +5481,7 @@ peres
 peri
 perigon
 peril
+peris
 perlite
 perm
 perp
@@ -5699,6 +5731,9 @@ preboil
 preboils
 prebuy
 prebuys
+precis
+precising
+precoding
 pree
 prelaw
 preoral
@@ -5713,8 +5748,12 @@ prester
 pretor
 prex
 prey
+price
+priced
+pride
 prier
 prig
+prising
 pro
 proa
 proas
@@ -5968,6 +6007,7 @@ reciting
 reck
 recking
 recks
+recoding
 recoin
 recoins
 recon
@@ -6170,6 +6210,7 @@ ribs
 rice
 riced
 ricer
+rich
 richen
 ricin
 ricing
@@ -6221,6 +6262,7 @@ rise
 risen
 riser
 rises
+rising
 risk
 risks
 rite
@@ -6230,6 +6272,7 @@ ritzes
 rive
 river
 rives
+riving
 roach
 road
 roadeo
@@ -6802,6 +6845,7 @@ since
 sine
 sines
 sing
+singe
 sings
 sinh
 sins
@@ -6813,6 +6857,7 @@ siped
 sipes
 sir
 sire
+sired
 siree
 siren
 sirens
@@ -8041,6 +8086,7 @@ vend
 vendee
 vendees
 vends
+venire
 venom
 vent
 vents
@@ -8103,6 +8149,7 @@ vinasse
 vinasses
 vine
 vines
+vinic
 vino
 vins
 viol
@@ -8122,6 +8169,7 @@ vised
 vises
 visible
 visibles
+vising
 visit
 visor
 vita
