@@ -74,6 +74,7 @@ adult
 adulting
 adultings
 adults
+adust
 adv
 advance
 advancer
@@ -86,6 +87,8 @@ aerier
 aero
 afar
 afars
+afferent
+afferents
 aflame
 afore
 afro
@@ -96,6 +99,7 @@ again
 agamic
 agape
 agapeic
+agaze
 age
 aged
 agee
@@ -477,6 +481,9 @@ atting
 auger
 augers
 augh
+augur
+augurs
+august
 auks
 auld
 aulic
@@ -1556,6 +1563,8 @@ dad
 dada
 daddle
 dads
+daff
+daffs
 daft
 dags
 dah
@@ -2075,6 +2084,7 @@ eerie
 eery
 eew
 effort
+effs
 eft
 efts
 egad
@@ -2384,6 +2394,7 @@ faun
 faux
 fava
 fay
+faze
 feal
 fear
 fears
@@ -2421,6 +2432,7 @@ fere
 feria
 ferly
 fern
+ferns
 ferrotype
 ferry
 ferula
@@ -2626,6 +2638,10 @@ gae
 gaed
 gaen
 gaes
+gaff
+gaffe
+gaffer
+gaffs
 gag
 gage
 gain
@@ -2685,6 +2701,7 @@ gater
 gates
 gator
 gats
+gaud
 gaum
 gaun
 gaur
@@ -2692,6 +2709,7 @@ gaurs
 gave
 gays
 gaze
+gazer
 gear
 gearhead
 geck
@@ -2979,6 +2997,7 @@ gurnet
 gush
 gushy
 gust
+guts
 guys
 gyno
 gynos
@@ -6393,6 +6412,8 @@ rued
 rueing
 ruer
 rues
+ruga
+rugae
 rugosa
 rugs
 ruin
@@ -7811,6 +7832,7 @@ truces
 true
 trueing
 trues
+trug
 trull
 trulls
 truly
@@ -8503,6 +8525,8 @@ yuan
 yulan
 yule
 yupon
+zaffer
+zaffre
 zas
 zeal
 zeda

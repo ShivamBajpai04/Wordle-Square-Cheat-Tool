@@ -1529,6 +1529,7 @@ affectionateness
 affective
 affenpinscher
 afferent
+afferents
 affiance
 affiant
 affidavit
@@ -6076,6 +6077,7 @@ augmentative
 augmented
 augmentin
 augur
+augurs
 augury
 august
 augusta
@@ -20138,6 +20140,7 @@ daedal
 daedalus
 daegu
 daemon
+daff
 daffo
 daffodil
 daffs
@@ -25418,6 +25421,7 @@ effortless
 effortlessly
 effortlessness
 effrontery
+effs
 effulgence
 effulgent
 effuse
@@ -27032,7 +27036,6 @@ ern
 erne
 ernes
 erns
-ernst
 erode
 eroded
 eroding
@@ -28453,7 +28456,6 @@ fagot
 fagoting
 fagots
 fags
-fagus
 fah
 fahd
 fahrenheit
@@ -29128,7 +29130,6 @@ fenoprofen
 fenrir
 fens
 fentanyl
-fents
 fenugreek
 fenusa
 feod
@@ -31722,7 +31723,6 @@ gadolinite
 gadolinium
 gads
 gadsden
-gadus
 gae
 gaed
 gaelic
@@ -52958,7 +52958,6 @@ nerds
 nerdy
 nereid
 nereus
-nerfs
 nergal
 nerita
 neritic
@@ -82170,6 +82169,7 @@ trues
 truest
 truffaut
 truffle
+trug
 trugo
 trugs
 truism
@@ -82258,7 +82258,6 @@ tsoris
 tsouic
 tsuba
 tsubo
-tsuga
 tsunami
 tsundere
 tsuris
@@ -89791,6 +89790,8 @@ zabra
 zabrze
 zacharias
 zacks
+zaffer
+zaffre
 zaftig
 zag
 zaglossus
