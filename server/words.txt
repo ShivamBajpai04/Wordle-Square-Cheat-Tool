@@ -30836,6 +30836,7 @@ foryml
 forze
 fosamax
 fosbury
+foss
 fossa
 fosse
 fossil
@@ -33183,6 +33184,7 @@ glowed
 glower
 glowering
 gloweringly
+glowers
 glowing
 glowingly
 glows
@@ -34229,6 +34231,8 @@ grooving
 groovy
 grope
 groped
+groper
+gropers
 groping
 gropingly
 gropius
@@ -34302,10 +34306,12 @@ groves
 grovy
 grow
 grower
+growers
 growing
 growl
 growler
 growling
+growls
 grown
 grownup
 grows
@@ -34536,7 +34542,6 @@ gulping
 gulps
 gulpy
 guls
-gulu
 gulyas
 gum
 gumbo
@@ -46191,6 +46196,7 @@ lop
 lope
 loped
 loper
+lopers
 lopes
 lophiidae
 lophius
@@ -55711,7 +55717,6 @@ ores
 orestes
 orf
 orff
-orful
 org
 organ
 organdie
@@ -61524,7 +61529,6 @@ porcupinefish
 porcupines
 pore
 pored
-porer
 pores
 porey
 porge
@@ -61892,7 +61896,6 @@ powis
 pownd
 powns
 powny
-powre
 pows
 powsy
 powwow
@@ -63298,10 +63301,12 @@ provokingly
 provos
 provost
 prow
+prower
 prowess
 prowk
 prowl
 prowler
+prowls
 prows
 proxemics
 proxima
@@ -66640,6 +66645,7 @@ reproducibly
 reproduction
 reproductive
 reproof
+repros
 reproval
 reprove
 reprover
@@ -68015,6 +68021,7 @@ roped
 ropedancer
 ropemaker
 roper
+ropers
 ropes
 ropewalk
 ropewalker
@@ -68234,6 +68241,7 @@ rowed
 rowel
 rowen
 rower
+rowers
 rowet
 rowie
 rowing
@@ -68241,6 +68249,7 @@ rowlock
 rowme
 rownd
 rowns
+rows
 rowth
 rowts
 royal
@@ -73116,6 +73125,7 @@ sloop
 slop
 slope
 sloped
+sloper
 slopes
 sloping
 slopingly
@@ -77022,6 +77032,7 @@ sultanate
 sultrily
 sultriness
 sultry
+sulu
 sulus
 sum
 sumac
@@ -82682,7 +82693,6 @@ twitterverse
 twixt
 two
 twocs
-twoer
 twofer
 twofold
 twonk
@@ -82913,6 +82923,7 @@ ultraviolet
 ulu
 ululate
 ululation
+ulus
 ulva
 ulvaceae
 ulvales
@@ -88028,7 +88039,6 @@ were
 werent
 werewolf
 werfel
-werfs
 wernicke
 wersh
 wert

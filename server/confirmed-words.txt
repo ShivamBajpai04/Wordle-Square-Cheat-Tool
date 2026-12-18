@@ -2579,12 +2579,14 @@ forme
 fort
 forte
 forty
+foss
 foul
 foully
 fouls
 four
 fousty
 fowl
+fowls
 foys
 frae
 frag
@@ -2599,8 +2601,10 @@ frig
 frisks
 frit
 froe
+frore
 frother
 frow
+frows
 frug
 frugs
 fruited
@@ -2610,6 +2614,7 @@ fucose
 fuds
 fuel
 fugs
+fugu
 full
 fulls
 fully
@@ -2627,6 +2632,7 @@ furls
 furs
 fuse
 fused
+fuss
 gab
 gabion
 gable
@@ -2856,11 +2862,16 @@ glop
 gloss
 glost
 glout
+glow
+glower
+glowers
+glows
 glue
 glued
 glues
 glug
 gluier
+glum
 glut
 glute
 glycin
@@ -2962,10 +2973,20 @@ grip
 grit
 griz
 grody
+grope
+groper
+gropers
+gross
 grot
 grove
 groves
 grovy
+grow
+grower
+growers
+growl
+growls
+grows
 grr
 grum
 grunt
@@ -4145,6 +4166,8 @@ looted
 loots
 lop
 lope
+loper
+lopers
 loping
 lops
 lor
@@ -4182,6 +4205,8 @@ lovier
 low
 lowe
 lowed
+lower
+lowers
 lows
 lubric
 lubrical
@@ -5734,6 +5759,9 @@ pottos
 poult
 pout
 pouted
+power
+powerful
+powers
 pows
 pram
 prang
@@ -5778,6 +5806,7 @@ proa
 proas
 prof
 proffer
+profs
 prog
 prolan
 proleg
@@ -5786,6 +5815,7 @@ proms
 prone
 proning
 pros
+pross
 protea
 protei
 protein
@@ -5794,6 +5824,11 @@ protyl
 protyle
 prove
 proves
+prow
+prower
+prowl
+prowls
+prows
 pruta
 psalm
 psi
@@ -6137,6 +6172,7 @@ reno
 renos
 rent
 rents
+reorg
 rep
 repass
 repasses
@@ -6147,9 +6183,11 @@ repin
 repine
 replot
 repo
+report
 repos
 repp
 repro
+repros
 reproval
 reps
 republic
@@ -6357,6 +6395,8 @@ root
 rootle
 roots
 rope
+roper
+ropers
 ropiest
 roscoe
 rose
@@ -6401,6 +6441,9 @@ roves
 row
 rowan
 rowel
+rower
+rowers
+rows
 rubati
 rubier
 ruby
@@ -6948,10 +6991,13 @@ slog
 sloid
 sloids
 slop
+slope
+sloper
 slops
 slot
 sloth
 slow
+slower
 slub
 slue
 slued
@@ -7061,6 +7107,7 @@ solids
 solidus
 solo
 sols
+solum
 solus
 som
 soma
@@ -7097,6 +7144,7 @@ sore
 sored
 sorehead
 sorel
+sorer
 sorgho
 sori
 sorn
@@ -7125,6 +7173,7 @@ sous
 souse
 souser
 souslik
+sower
 sows
 soy
 soya
@@ -7261,6 +7310,7 @@ sukkot
 sulci
 sulk
 sulks
+sulu
 sum
 sumi
 sumis
@@ -7309,6 +7359,7 @@ swings
 swipe
 swiper
 swop
+swore
 swot
 swum
 syce
@@ -7769,6 +7820,7 @@ tres
 tress
 tret
 trets
+trews
 trey
 treyf
 triacs
@@ -7825,6 +7877,7 @@ troupers
 troupes
 trow
 trowel
+trows
 troy
 troys
 truce
@@ -7890,6 +7943,7 @@ tux
 twa
 twae
 twas
+twerp
 twig
 twigs
 twin
@@ -7917,6 +7971,7 @@ ulna
 ulnar
 ulnas
 ultra
+ulus
 umps
 ums
 unai
@@ -8412,6 +8467,7 @@ wodge
 wodges
 woe
 woes
+woful
 wok
 woke
 woker
