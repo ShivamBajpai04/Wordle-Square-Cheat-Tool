@@ -421,6 +421,7 @@ army
 arnica
 aro
 aros
+arousing
 arowana
 arowanas
 arpen
@@ -431,6 +432,7 @@ arris
 ars
 arse
 arses
+arsis
 arson
 art
 artal
@@ -1022,6 +1024,8 @@ carex
 caring
 carings
 cark
+carking
+carks
 carl
 carle
 carls
@@ -1031,6 +1035,7 @@ carol
 carols
 carom
 caroms
+carousing
 carp
 carped
 carpel
@@ -1109,6 +1114,7 @@ cesti
 cete
 chad
 chadar
+chads
 chafe
 chafed
 chaffs
@@ -1136,6 +1142,9 @@ charge
 charger
 chargers
 charges
+chark
+charking
+charks
 charlatan
 charlatans
 charr
@@ -1173,8 +1182,13 @@ cholo
 cholos
 chon
 chop
+chorus
+chorusing
+chorussing
 chose
 chosen
+chousing
+chusing
 ciao
 cider
 ciders
@@ -1555,6 +1569,8 @@ cyme
 cynic
 cynics
 cyton
+czar
+czars
 dace
 daces
 dacha
@@ -1601,6 +1617,9 @@ daps
 dare
 dared
 dares
+dark
+darking
+darks
 darn
 das
 dash
@@ -2820,6 +2839,7 @@ gimp
 gin
 ginger
 gink
+ginks
 ginned
 ginner
 gins
@@ -3025,6 +3045,10 @@ gynos
 gyri
 haar
 habu
+hack
+hacking
+hackings
+hacks
 had
 hadal
 hade
@@ -3079,6 +3103,8 @@ harem
 hares
 hark
 harked
+harking
+harks
 harl
 harm
 harms
@@ -3312,10 +3338,13 @@ horas
 horde
 horded
 hork
+horking
+horks
 horn
 horned
 horse
 horses
+horsing
 horst
 hos
 hose
@@ -3325,6 +3354,10 @@ hosey
 host
 hosta
 hots
+hour
+hours
+housing
+housings
 hove
 hover
 hovers
@@ -3350,6 +3383,9 @@ hurt
 hurter
 hurts
 husk
+husking
+huskings
+husks
 hut
 huts
 hyla
@@ -3719,6 +3755,7 @@ kinds
 kine
 kines
 king
+kings
 kino
 kinos
 kins
@@ -4956,6 +4993,7 @@ nips
 nisei
 niseis
 nisi
+nisus
 nit
 nite
 niter
@@ -5255,6 +5293,7 @@ opts
 opuntia
 opus
 ora
+orach
 orad
 oral
 orang
@@ -5919,6 +5958,7 @@ races
 racing
 rack
 racking
+racks
 racy
 rad
 raddle
@@ -6257,6 +6297,7 @@ rhino
 rhizoid
 rho
 rhos
+rhus
 ria
 rial
 rials
@@ -6429,6 +6470,7 @@ roup
 roupet
 rouse
 roused
+rousing
 rout
 route
 router
@@ -6482,6 +6524,8 @@ runt
 ruse
 ruses
 rush
+rusk
+rusks
 rust
 rustic
 rustily
@@ -6618,6 +6662,8 @@ scend
 scends
 scenic
 scenical
+schuss
+schussing
 scone
 scones
 score
@@ -6912,6 +6958,8 @@ sing
 singe
 sings
 sinh
+sink
+sinks
 sins
 sinus
 sinuses
@@ -6955,6 +7003,8 @@ skee
 skier
 skies
 skim
+skin
+skins
 skip
 skis
 skol
@@ -7346,6 +7396,7 @@ surras
 sus
 sused
 suses
+susing
 suss
 sutra
 swag

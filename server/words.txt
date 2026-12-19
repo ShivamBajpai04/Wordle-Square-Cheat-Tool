@@ -4869,7 +4869,6 @@ arcs
 arcsec
 arcsecant
 arcsecond
-arcsin
 arcsine
 arctan
 arctangent
@@ -5002,7 +5001,6 @@ argyroxiphium
 arhant
 arhat
 arhats
-arhus
 aria
 ariadne
 ariana
@@ -5149,6 +5147,7 @@ arousal
 arouse
 aroused
 arouser
+arousing
 arowana
 arowanas
 arpas
@@ -12890,6 +12889,7 @@ carissa
 carjack
 carjacking
 cark
+carking
 carks
 carl
 carle
@@ -14214,6 +14214,8 @@ charitably
 charity
 charivari
 chark
+charking
+charks
 charlatan
 charlatanism
 charlatans
@@ -14956,13 +14958,15 @@ chorizo
 choroid
 chortle
 chorus
+chorusing
+chorussing
 chose
 chosen
 choss
 chott
-chou
 chough
 chouse
+chousing
 chout
 choux
 chow
@@ -15116,6 +15120,7 @@ churr
 churrigueresco
 churrigueresque
 chuse
+chusing
 chute
 chutes
 chutney
@@ -20104,7 +20109,6 @@ dachau
 dachshund
 dacite
 dacitic
-dacks
 dacninae
 dacoit
 dacoity
@@ -20366,6 +20370,7 @@ darkening
 darker
 darkey
 darkie
+darking
 darkish
 darkling
 darkly
@@ -34824,6 +34829,8 @@ hacked
 hackee
 hackelia
 hacker
+hacking
+hackings
 hackle
 hackles
 hackmatack
@@ -35430,6 +35437,7 @@ harim
 hark
 harked
 harken
+harking
 harks
 harl
 harlem
@@ -37399,6 +37407,7 @@ horizontal
 horizontality
 horizontally
 hork
+horking
 horks
 horme
 hormism
@@ -37482,6 +37491,7 @@ horsewhip
 horsewhipping
 horsewoman
 horsey
+horsing
 horst
 horsy
 hortative
@@ -37491,7 +37501,6 @@ horticultural
 horticulturally
 horticulture
 horticulturist
-horus
 hos
 hosanna
 hose
@@ -37626,6 +37635,7 @@ housewifery
 housework
 housewrecker
 housing
+housings
 housman
 houston
 houts
@@ -37937,6 +37947,7 @@ husk
 huskily
 huskiness
 husking
+huskings
 husks
 husky
 husos
@@ -67870,7 +67881,6 @@ roguishly
 roguishness
 roguy
 rohun
-rohus
 rohypnol
 roid
 roids
@@ -68524,7 +68534,6 @@ rushlike
 rushmore
 rushy
 rusk
-ruskin
 rusks
 rusky
 rusma
@@ -69934,6 +69943,7 @@ schulz
 schumann
 schumpeter
 schuss
+schussing
 schutzstaffel
 schwa
 schwann
@@ -77490,6 +77500,7 @@ suses
 sushi
 susian
 susiana
+susing
 suslik
 suspect
 suspected
@@ -89799,7 +89810,6 @@ zabaglione
 zabra
 zabrze
 zacharias
-zacks
 zaffer
 zaffre
 zaftig
