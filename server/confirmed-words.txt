@@ -1282,6 +1282,7 @@ cob
 coca
 cocain
 cock
+coco
 cod
 coda
 code
@@ -1351,6 +1352,8 @@ commitments
 commits
 commos
 comms
+communicating
+communication
 comp
 comparing
 comped
@@ -1374,6 +1377,7 @@ confuse
 confused
 confusedness
 conge
+congo
 coni
 conic
 conics
@@ -1394,6 +1398,7 @@ consumer
 consumerism
 consumerisms
 consumes
+contain
 conte
 conus
 cony
@@ -3414,6 +3419,7 @@ icker
 icon
 icones
 iconic
+ictic
 icy
 idea
 ideas
@@ -3482,6 +3488,7 @@ incel
 incident
 inciting
 incog
+incognita
 incubi
 incult
 incur
@@ -4621,6 +4628,7 @@ mina
 minae
 minas
 mincier
+mincing
 mind
 minds
 mine
@@ -4724,6 +4732,7 @@ monie
 monilia
 monish
 monism
+mono
 monte
 moo
 mood
@@ -4791,10 +4800,12 @@ mull
 mulla
 mullas
 mulls
+mump
 mums
 mung
 muni
 munis
+munition
 muntin
 muon
 mura
@@ -5161,6 +5172,7 @@ ocean
 ocelot
 ocelots
 oche
+ocicat
 ocker
 octal
 octan
@@ -8023,6 +8035,7 @@ ulnar
 ulnas
 ultra
 ulus
+umiac
 umps
 ums
 unai
@@ -8044,6 +8057,7 @@ unclear
 unclearly
 unco
 uncoy
+unction
 uncured
 uncus
 uncut
@@ -8063,6 +8077,7 @@ unfed
 unhasp
 uni
 unica
+unicom
 union
 unis
 unisex
@@ -8070,6 +8085,7 @@ unit
 unite
 uniter
 unites
+uniting
 units
 unjam
 unjams

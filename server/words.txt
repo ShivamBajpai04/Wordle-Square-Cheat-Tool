@@ -39447,6 +39447,7 @@ included
 inclusion
 inclusive
 incog
+incognita
 incognito
 incognizable
 incognizance
@@ -54829,7 +54830,7 @@ ochre
 ochroma
 ochronosis
 ochry
-ocimum
+ocicat
 ocker
 ockham
 ocotillo
@@ -54851,7 +54852,6 @@ octavian
 octavo
 octet
 octette
-octic
 octillion
 octli
 october
@@ -55337,7 +55337,6 @@ onlay
 online
 onlooker
 only
-onmun
 ono
 onobrychis
 onoclea
@@ -61382,7 +61381,6 @@ pompously
 pompousness
 pomps
 poms
-ponca
 ponce
 poncho
 poncirus
@@ -61423,7 +61421,6 @@ ponselle
 ponstel
 pontederia
 pontederiaceae
-pontiac
 pontifex
 pontiff
 pontifical
@@ -84117,6 +84114,7 @@ unica
 unicameral
 unicef
 unicellular
+unicom
 unicorn
 unicuspid
 unicycle
