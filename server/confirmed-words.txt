@@ -635,11 +635,14 @@ beet
 beets
 beezer
 befog
+began
 beget
 begin
 begs
 behoof
 beigy
+being
+beings
 bel
 belch
 belie
@@ -954,6 +957,7 @@ cafe
 cafs
 cage
 cager
+cages
 cagier
 caging
 caid
@@ -996,7 +1000,9 @@ canes
 canid
 canids
 canine
+canines
 caning
+canings
 canna
 cannot
 canola
@@ -1047,6 +1053,7 @@ carse
 casa
 case
 cased
+casein
 cases
 cashoo
 casing
@@ -2515,7 +2522,10 @@ finality
 finca
 fincas
 fine
+fines
 finial
+fining
+finings
 finis
 finito
 fino
@@ -3225,6 +3235,7 @@ hiders
 hides
 hie
 hied
+hieing
 hies
 high
 hike
@@ -3241,6 +3252,7 @@ hind
 hinder
 hinds
 hinge
+hinges
 hins
 hint
 hints
@@ -3437,6 +3449,7 @@ idyll
 iftar
 iftars
 iglu
+ignify
 ignition
 ignitions
 ignore
@@ -4914,6 +4927,7 @@ neat
 neater
 neath
 neats
+nebs
 neck
 necking
 necks
@@ -4994,6 +5008,7 @@ nimmed
 nims
 nine
 niner
+nines
 ninon
 ninons
 nip
@@ -5420,6 +5435,8 @@ padi
 padle
 pads
 paean
+paesan
+paesani
 page
 pager
 paging
@@ -5543,6 +5560,7 @@ pegs
 peh
 pehs
 pein
+peining
 peke
 pele
 pelite
@@ -5637,6 +5655,8 @@ pickerel
 pics
 pie
 pied
+pieing
+pieings
 pier
 piers
 pies
@@ -5666,12 +5686,14 @@ ping
 pinger
 pingo
 pingos
+pings
 pining
 pink
 pins
 pint
 pints
 piny
+pinyin
 pion
 pions
 pious
@@ -6610,6 +6632,7 @@ saner
 sang
 sangha
 sanies
+saning
 sanjak
 sank
 sans
@@ -6738,7 +6761,9 @@ sego
 segos
 segs
 sei
+seif
 seine
+seining
 seis
 seise
 seiser
@@ -6772,6 +6797,7 @@ sends
 sendup
 sene
 senes
+sengi
 senhor
 senhors
 senna
@@ -8075,9 +8101,13 @@ undos
 undy
 unfed
 unhasp
+unhinge
+unhinges
 uni
 unica
 unicom
+unify
+unifying
 union
 unis
 unisex
@@ -8618,6 +8648,7 @@ yin
 yins
 yip
 yipe
+yipes
 yird
 ylem
 ylems

@@ -111,7 +111,6 @@ abelmoschus
 abelmosk
 abenaki
 abend
-abeng
 aberdare
 aberdeen
 aberdonian
@@ -1388,7 +1387,6 @@ aegates
 aegean
 aegiceras
 aegilops
-aegina
 aegir
 aegis
 aegisthus
@@ -8215,7 +8213,6 @@ benevolence
 benevolent
 benevolently
 benficiate
-benga
 bengal
 bengali
 benghazi
@@ -12438,7 +12435,9 @@ canid
 canidae
 canids
 canine
+canines
 caning
+canings
 canistel
 canister
 canker
@@ -29620,6 +29619,8 @@ finial
 finical
 finicky
 finif
+fining
+finings
 finis
 finish
 finished
@@ -32434,7 +32435,6 @@ genetta
 geneva
 genevan
 genevas
-genf
 genial
 geniality
 genially
@@ -36597,6 +36597,7 @@ hidrosis
 hidrotic
 hie
 hied
+hieing
 hiemal
 hiera
 hieracium
@@ -37750,8 +37751,6 @@ huguenot
 huh
 huhus
 hui
-huias
-huies
 huisache
 huji
 hukou
@@ -38681,6 +38680,7 @@ iglus
 ignatius
 igneous
 ignescent
+ignify
 ignitable
 ignite
 ignited
@@ -40075,7 +40075,6 @@ infuse
 infusion
 infusoria
 infusorian
-ingan
 ingathering
 ingeminate
 ingenious
@@ -52282,7 +52281,6 @@ nagari
 nagas
 nagasaki
 nageia
-nages
 nagged
 nagger
 nagging
@@ -54539,7 +54537,6 @@ nyssaceae
 nystagmus
 nystan
 nystatin
-nyung
 nyuse
 nyuze
 oaf
@@ -56889,6 +56886,8 @@ paeon
 paeonia
 paeoniaceae
 paeony
+paesan
+paesani
 pagad
 pagan
 paganini
@@ -58199,7 +58198,6 @@ peaty
 peavey
 peavy
 peaze
-peba
 pebas
 pebble
 pebbly
@@ -58362,6 +58360,7 @@ pehlevi
 pehs
 peignoir
 pein
+peining
 peins
 peiping
 peirce
@@ -59840,6 +59839,8 @@ piecework
 pied
 piedmont
 pieds
+pieing
+pieings
 piemonte
 piend
 pieplant
@@ -68826,7 +68827,6 @@ sailplaning
 sails
 saimiri
 sain
-saine
 sainfoin
 sains
 saint
@@ -69179,6 +69179,7 @@ sanhedrin
 sanicle
 sanicula
 sanies
+saning
 sanious
 sanitariness
 sanitarium
@@ -70648,6 +70649,7 @@ sei
 seiche
 seidel
 seidhr
+seif
 seifs
 seigneur
 seigneury
@@ -70655,6 +70657,7 @@ seignior
 seigniorage
 seigniory
 seine
+seining
 seis
 seise
 seiser
@@ -83043,7 +83046,6 @@ unaffixed
 unafraid
 unaged
 unaggressive
-unagi
 unagitated
 unai
 unaided
@@ -84089,6 +84091,7 @@ unhewn
 unhindered
 unhinge
 unhinged
+unhinges
 unhip
 unhit
 unhitch
