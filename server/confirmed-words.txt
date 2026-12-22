@@ -531,8 +531,13 @@ aye
 ayes
 ayin
 ayins
+azan
+azans
 azide
 azine
+azon
+azonal
+azons
 bacon
 bacons
 bade
@@ -553,6 +558,7 @@ balk
 ball
 ballet
 ballute
+balti
 bams
 ban
 banc
@@ -572,6 +578,7 @@ banned
 bannock
 banns
 bans
+banzai
 bap
 baps
 bar
@@ -587,6 +594,8 @@ barm
 barmen
 barmie
 barms
+barn
+barns
 barrage
 barrages
 barre
@@ -851,11 +860,16 @@ brag
 brain
 braise
 bran
+brans
+brant
+brantail
 bras
 brat
 brats
 bravas
 brawer
+braza
+brazil
 bream
 breams
 bred
@@ -880,6 +894,8 @@ bruising
 bruits
 brut
 brutal
+brutalization
+brutalizations
 bruting
 buck
 bucket
@@ -3610,6 +3626,7 @@ ivied
 ivies
 ivorier
 iwis
+izar
 jail
 jails
 jake
@@ -3910,6 +3927,8 @@ large
 larges
 lari
 larn
+larns
+larnt
 larp
 larper
 lars
@@ -4150,6 +4169,8 @@ live
 lived
 livre
 llama
+llano
+llanos
 loach
 load
 loads
@@ -4918,6 +4939,7 @@ naves
 navies
 navs
 navy
+nazi
 nduja
 ndujas
 neap
@@ -7152,6 +7174,7 @@ soapinesses
 soar
 soars
 soave
+soba
 sober
 sobs
 soca
@@ -7204,6 +7227,7 @@ some
 soms
 son
 sonar
+sonata
 sonde
 sondes
 sone
@@ -7534,6 +7558,7 @@ tardo
 tare
 tares
 tarn
+tarns
 taro
 tarp
 tarre
@@ -7545,6 +7570,7 @@ tas
 tase
 taser
 tat
+tatar
 tate
 tats
 tau
@@ -8019,6 +8045,10 @@ tunicae
 tunics
 tuning
 tuns
+turban
+turbans
+turbo
+turbos
 turn
 turns
 turr
@@ -8047,12 +8077,14 @@ type
 tyre
 tyring
 tyro
+tzar
 udo
 udon
 udos
 uke
 ukes
 ulan
+ulans
 ulcer
 ulexite
 ulexites
@@ -8161,11 +8193,14 @@ uptalk
 uptalks
 uptilt
 uptilts
+urania
 uranism
 urari
 uraris
 urate
 urates
+urban
+urbs
 urds
 urea
 ureas

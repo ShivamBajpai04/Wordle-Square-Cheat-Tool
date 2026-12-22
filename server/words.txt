@@ -4145,7 +4145,6 @@ antivert
 antiviral
 antler
 antlered
-antlia
 antlion
 antofagasta
 antoninus
@@ -4193,7 +4192,6 @@ anyway
 anyways
 anywhere
 anzac
-anzio
 aorist
 aoristic
 aorta
@@ -6551,6 +6549,7 @@ azadirachta
 azadirachtin
 azalea
 azaleastrum
+azan
 azans
 azathioprine
 azedarach
@@ -6572,6 +6571,7 @@ azoimide
 azole
 azolla
 azollaceae
+azon
 azonal
 azonic
 azons
@@ -7193,7 +7193,6 @@ banteringly
 banting
 bantoid
 bants
-bantu
 banty
 banya
 banyan
@@ -9935,7 +9934,6 @@ bonus
 bonxie
 bony
 bonyness
-bonza
 bonze
 bonzer
 boo
@@ -10532,6 +10530,7 @@ brandysnap
 brank
 brans
 brant
+brantail
 braque
 bras
 brasenia
@@ -10599,7 +10598,6 @@ brazier
 brazil
 brazilian
 brazilwood
-brazos
 brazzaville
 breach
 bread
@@ -10866,7 +10864,6 @@ brittle
 brittlebush
 brittleness
 brize
-brno
 bro
 broach
 broached
@@ -11094,6 +11091,7 @@ brutalisation
 brutalise
 brutality
 brutalization
+brutalizations
 brutalize
 brutally
 brute
@@ -44167,7 +44165,6 @@ laputan
 lapwing
 lar
 laramie
-larbo
 larboard
 larcener
 larcenist
@@ -44511,8 +44508,6 @@ lazed
 lazes
 lazily
 laziness
-lazio
-lazos
 lazuli
 lazuline
 lazy
@@ -45839,6 +45834,7 @@ lizardfish
 ljubljana
 llama
 llano
+llanos
 llullaillaco
 loach
 load
@@ -55629,8 +55625,6 @@ orangewood
 orangish
 orangutan
 orangutang
-orans
-orant
 orasone
 orate
 oration
@@ -56122,7 +56116,6 @@ ouphes
 ouphs
 our
 ouranopithecus
-ouranos
 ourey
 ourie
 ours
@@ -65076,7 +65069,6 @@ ranula
 ranunculaceae
 ranunculales
 ranunculus
-raoulia
 rap
 rapacious
 rapaciously
@@ -65264,7 +65256,6 @@ ratus
 raucous
 raucously
 raudixin
-rauli
 raunch
 raunchy
 raupo
@@ -65331,7 +65322,6 @@ rayne
 rayon
 rayons
 rays
-razai
 razbliuto
 raze
 razed
@@ -73634,6 +73624,7 @@ soaring
 soars
 soave
 sob
+soba
 sobas
 sobbing
 sobbingly
@@ -73644,7 +73635,6 @@ soberly
 soberness
 sobersided
 sobersides
-sobralia
 sobriety
 sobriquet
 sobs
@@ -78141,7 +78131,6 @@ tabooli
 tabor
 tabora
 taboret
-tabos
 tabour
 tabouret
 tabriz
@@ -82463,6 +82452,7 @@ turacou
 turakoo
 turban
 turbaned
+turbans
 turbatrix
 turbellaria
 turbid
@@ -82476,6 +82466,7 @@ turbofan
 turbogenerator
 turbojet
 turboprop
+turbos
 turbot
 turbulence
 turbulency
@@ -85454,7 +85445,6 @@ uracil
 uraei
 uraemia
 uraemic
-urali
 uralic
 urals
 uranalysis
@@ -85492,6 +85482,7 @@ urbanize
 urbanized
 urbex
 urbia
+urbs
 urceolate
 urceole
 urchin
@@ -85545,7 +85536,6 @@ urine
 urines
 urmia
 urn
-urnal
 urns
 urobilin
 urobilinogen
@@ -90065,7 +90055,6 @@ zombi
 zombie
 zona
 zonae
-zonal
 zonary
 zonda
 zone
