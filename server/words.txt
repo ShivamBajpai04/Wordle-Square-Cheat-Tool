@@ -1189,6 +1189,7 @@ admits
 admittable
 admittance
 admittedly
+admitter
 admittible
 admix
 admixture
@@ -20176,7 +20177,6 @@ daily
 daimen
 daimler
 daimon
-daint
 daintily
 daintiness
 dainty
@@ -21325,6 +21325,7 @@ demilitarize
 demille
 demimondaine
 demimonde
+deminer
 demineralisation
 demineralise
 demineralization
@@ -27383,7 +27384,6 @@ etropus
 etruria
 etruscan
 etruscology
-ettle
 etude
 etudes
 etui
@@ -29087,6 +29087,7 @@ femaleness
 feme
 femes
 femic
+feminie
 feminine
 feminineness
 femininity
@@ -30336,7 +30337,6 @@ flytrap
 flyway
 flyweight
 flywheel
-fmri
 fnarr
 fnma
 foal
@@ -40820,11 +40820,13 @@ intimal
 intimate
 intimately
 intimation
+intime
 intimidate
 intimidated
 intimidating
 intimidation
 intis
+intitle
 into
 intolerable
 intolerably
@@ -44838,6 +44840,7 @@ lenin
 leningrad
 leninism
 lenis
+lenite
 lenitive
 lenity
 lennoaceae
@@ -44852,7 +44855,6 @@ lenswoman
 lent
 lenten
 lententide
-lentia
 lentibulariaceae
 lentic
 lenticel
@@ -48795,11 +48797,11 @@ meh
 meids
 meiko
 meils
+meinie
 meiny
 meiosis
 meiotic
 meissner
-meitner
 meitnerium
 mekka
 mekong
@@ -49729,6 +49731,7 @@ midsummer
 midterm
 midvein
 midwatch
+midwater
 midway
 midweek
 midweekly
@@ -53035,7 +53038,6 @@ netop
 nets
 netscape
 nett
-netta
 netted
 netter
 netting
@@ -53287,6 +53289,7 @@ nictitate
 nictitation
 nidal
 nidaros
+nidate
 nidation
 niddm
 nide
@@ -66975,6 +66978,9 @@ reticulitermes
 reticulocyte
 reticulum
 retie
+retied
+retime
+retimed
 retina
 retinal
 retine
@@ -66990,6 +66996,7 @@ retired
 retiree
 retirement
 retiring
+retitle
 retold
 retool
 retore
@@ -78721,7 +78728,6 @@ tate
 tater
 tates
 taths
-tatie
 tatouay
 tats
 tatted
@@ -79369,6 +79375,7 @@ terminated
 termination
 terminative
 terminator
+termini
 terminological
 terminology
 terminus
@@ -80439,6 +80446,7 @@ tinglier
 tingling
 tingly
 tings
+tinier
 tinily
 tininess
 tining
@@ -87353,7 +87361,6 @@ wahhabism
 wahoo
 wahunsonacock
 wahvey
-waide
 waif
 waifs
 waifu
@@ -87744,6 +87751,7 @@ watson
 watt
 wattage
 watteau
+watter
 wattle
 wattmeter
 watts
@@ -88512,6 +88520,7 @@ wily
 wimble
 wimbledon
 wimp
+wimped
 wimpish
 wimple
 wimps
@@ -88592,6 +88601,7 @@ wingspread
 wingstem
 wingwoman
 wingy
+winier
 wining
 winish
 wink
@@ -88622,11 +88632,13 @@ winter
 wintera
 winteraceae
 winterberry
+winterfed
 wintergreen
 winterise
 winterize
 wintertime
 wintery
+wintle
 wintriness
 wintry
 wintun
@@ -88735,6 +88747,7 @@ witness
 witnesser
 wits
 witted
+witter
 wittgenstein
 wittgensteinian
 witticism
