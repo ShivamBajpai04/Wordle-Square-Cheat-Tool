@@ -660,7 +660,9 @@ belch
 belie
 bell
 belle
+belly
 bels
+belt
 bema
 bend
 bends
@@ -702,6 +704,8 @@ bidi
 bids
 bield
 bier
+bifid
+bifidly
 big
 bigly
 bigs
@@ -749,6 +753,8 @@ bite
 bites
 biting
 bits
+bitt
+bitty
 blade
 blae
 blag
@@ -1702,10 +1708,14 @@ def
 defat
 defers
 deffer
+defi
+definite
+definitely
 defog
 deform
 defrag
 deft
+deftly
 defund
 defuser
 degrading
@@ -2069,6 +2079,7 @@ dyed
 dyer
 dyes
 dyne
+dynein
 dynel
 each
 eager
@@ -2167,6 +2178,7 @@ eld
 eldress
 elds
 elf
+elfin
 elfish
 elhi
 elicit
@@ -2474,8 +2486,10 @@ fehs
 feign
 feint
 fell
+felly
 felt
 felts
+felty
 fem
 feme
 feminie
@@ -2529,6 +2543,7 @@ fico
 fie
 fief
 field
+fiend
 fife
 fiftieths
 fig
@@ -2556,6 +2571,8 @@ finial
 fining
 finings
 finis
+finite
+finitely
 finito
 fino
 fins
@@ -2611,6 +2628,7 @@ flutterings
 flux
 fly
 flyman
+flyte
 foal
 foci
 foetors
@@ -3536,7 +3554,10 @@ incubi
 incult
 incur
 incus
+indefinite
+indefinitely
 index
+indie
 indol
 indue
 indues
@@ -8119,6 +8140,8 @@ tyee
 tyer
 tyes
 tyin
+tyne
+tyned
 type
 tyre
 tyring

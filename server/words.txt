@@ -8440,7 +8440,6 @@ betting
 bettong
 bettongia
 bettor
-betty
 betula
 betulaceae
 betulaceous
@@ -8630,6 +8629,7 @@ biffo
 biffs
 biffy
 bifid
+bifidly
 bifilar
 biflagellate
 bifocal
@@ -21001,6 +21001,7 @@ defervescence
 defervescent
 deffer
 deffo
+defi
 defiance
 defiant
 defiantly
@@ -24921,6 +24922,7 @@ dynast
 dynastic
 dynasty
 dyne
+dynein
 dynel
 dynes
 dynos
@@ -25712,7 +25714,6 @@ elevator
 eleven
 eleventh
 elf
-elfed
 elfin
 elfish
 elflike
@@ -45007,7 +45008,6 @@ letters
 letting
 lettish
 lettuce
-letty
 letup
 leu
 leucadendron
@@ -53317,7 +53317,6 @@ nifedipine
 niff
 niffs
 niffy
-nifle
 niftily
 nifty
 nigella
