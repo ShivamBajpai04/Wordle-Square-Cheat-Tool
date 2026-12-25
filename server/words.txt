@@ -29420,8 +29420,6 @@ fient
 fierce
 fiercely
 fierceness
-fiere
-fieri
 fierily
 fieriness
 fiers
@@ -43891,6 +43889,7 @@ laiks
 lain
 lair
 laird
+laired
 lairs
 lairy
 laith
@@ -45261,6 +45260,7 @@ lieutenancy
 lieutenant
 lieutenants
 lieve
+liever
 life
 lifeblood
 lifeboat
@@ -56396,9 +56396,11 @@ overdress
 overdressed
 overdrive
 overdue
+overdye
 overeager
 overeat
 overeating
+overed
 overemotional
 overemphasis
 overemphasise
@@ -56502,6 +56504,7 @@ overprotect
 overprotection
 overprotective
 overproud
+overqualified
 overrate
 overrating
 overreach
@@ -64290,11 +64293,11 @@ quagmire
 quags
 quahaug
 quahog
+quai
 quail
 quaint
 quaintly
 quaintness
-quair
 quais
 quake
 quaker
@@ -64351,6 +64354,7 @@ quarreler
 quarreller
 quarrelsome
 quarrelsomeness
+quarried
 quarrier
 quarry
 quarrying
@@ -64883,7 +64887,6 @@ rains
 rainstorm
 rainwater
 rainy
-raird
 rais
 raisable
 raise
@@ -66683,6 +66686,7 @@ reputably
 reputation
 repute
 reputedly
+requalified
 request
 requested
 requester
@@ -67485,7 +67489,7 @@ riemann
 riemannian
 riesling
 riesman
-rieve
+riever
 rif
 rifadin
 rifampin
@@ -89635,6 +89639,7 @@ yips
 yird
 yirds
 yirks
+yirr
 yirrs
 yirth
 yisrael

@@ -156,6 +156,8 @@ ain
 ains
 aioli
 air
+aired
+airer
 airest
 airman
 airn
@@ -2018,6 +2020,7 @@ dromon
 dromons
 drop
 drove
+drover
 droves
 druse
 druses
@@ -2133,6 +2136,7 @@ edema
 edemas
 edge
 edger
+edgy
 edh
 edit
 eds
@@ -2267,6 +2271,7 @@ epistle
 epithet
 epithets
 epos
+equal
 eques
 era
 eras
@@ -2289,6 +2294,7 @@ eroding
 eros
 erose
 err
+erred
 errs
 ers
 erses
@@ -2549,6 +2555,7 @@ fiftieths
 fig
 figs
 fila
+filar
 filets
 filk
 film
@@ -2576,6 +2583,9 @@ finitely
 finito
 fino
 fins
+fire
+fired
+firer
 firman
 firs
 fish
@@ -2600,6 +2610,7 @@ flames
 flams
 flamy
 flan
+flare
 flaw
 flax
 flay
@@ -2609,6 +2620,8 @@ fled
 flesh
 fleury
 fley
+flied
+flier
 flir
 flit
 flits
@@ -3929,6 +3942,8 @@ laics
 laid
 lain
 lair
+laird
+laired
 lairs
 laity
 lake
@@ -4145,6 +4160,8 @@ lies
 lieu
 lieutenant
 lieutenants
+lieve
+liever
 lift
 lifts
 light
@@ -5481,7 +5498,10 @@ outspoke
 oval
 oven
 over
+overdye
+overed
 overpass
+overqualified
 overs
 overset
 owe
@@ -6030,9 +6050,15 @@ qintar
 quad
 quag
 quags
+quai
+quail
+qualified
+qualifier
 quant
 quanta
+quare
 quark
+quarried
 quarry
 quarryman
 quasi
@@ -6340,6 +6366,7 @@ repros
 reproval
 reps
 republic
+requalified
 res
 resat
 reseau
@@ -6432,11 +6459,13 @@ rides
 rids
 riel
 riels
+riever
 rifs
 righto
 rigs
 rile
 riles
+rilievo
 rill
 rille
 rilles
@@ -6591,6 +6620,7 @@ routers
 routes
 routs
 rove
+roved
 rover
 roves
 row
@@ -8370,6 +8400,7 @@ vent
 vents
 vera
 veriest
+verified
 veritas
 vermian
 vermuth
@@ -8766,6 +8797,7 @@ yip
 yipe
 yipes
 yird
+yirr
 ylem
 ylems
 yobs
