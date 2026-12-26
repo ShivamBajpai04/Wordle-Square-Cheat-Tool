@@ -12872,6 +12872,7 @@ carica
 caricaceae
 caricature
 caricaturist
+caried
 caries
 carillon
 carillonneur
@@ -12891,6 +12892,7 @@ carking
 carks
 carl
 carle
+carlin
 carlina
 carload
 carlovingian
@@ -15150,6 +15152,7 @@ cicada
 cicadellidae
 cicadidae
 cicala
+cicale
 cicatrice
 cicatrise
 cicatrix
@@ -18727,7 +18730,6 @@ craggy
 crags
 cragsman
 cragswoman
-craic
 craig
 craigie
 crake
@@ -18987,6 +18989,7 @@ criminalism
 criminality
 criminalization
 criminalize
+criminalized
 criminally
 criminalness
 criminate
@@ -21207,6 +21210,7 @@ delichon
 delicious
 deliciously
 deliciousness
+delict
 delierywoman
 delight
 delighted
@@ -21228,6 +21232,7 @@ delinquent
 deliquesce
 deliquescent
 deliquium
+deliria
 delirious
 deliriously
 delirium
@@ -45416,6 +45421,7 @@ limestone
 limewater
 limey
 limicolae
+limina
 limit
 limitation
 limited
@@ -45429,6 +45435,7 @@ limits
 limn
 limned
 limner
+limnic
 limnimeter
 limning
 limnobium
@@ -64851,6 +64858,7 @@ raiks
 rail
 railbird
 railcar
+railed
 railer
 railhead
 railing
@@ -86670,7 +86678,6 @@ vigorously
 vigour
 viii
 viking
-vilde
 vile
 vilely
 vileness
@@ -87224,7 +87231,6 @@ voyeuristically
 voyeuse
 vozhd
 voznesenski
-vraic
 vrils
 vroom
 vrouw

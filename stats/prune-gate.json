@@ -3,10 +3,10 @@
   "boards": {
     "classic": {
       "pruneEnabled": true,
-      "observations": 722,
-      "days": 16,
+      "observations": 798,
+      "days": 17,
       "firstObserved": "2026-12-10",
-      "lastObserved": "2026-12-25",
+      "lastObserved": "2026-12-26",
       "lastContradiction": {
         "date": "2026-12-09",
         "words": [
