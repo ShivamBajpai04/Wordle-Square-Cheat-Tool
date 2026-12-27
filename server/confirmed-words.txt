@@ -22,6 +22,7 @@ abuser
 abut
 abys
 acai
+acais
 ace
 aced
 aces
@@ -191,6 +192,8 @@ alate
 alates
 alb
 albs
+alcaic
+alcaics
 alcid
 ale
 alec
@@ -252,6 +255,8 @@ alter
 alters
 alto
 alts
+alula
+alulae
 alum
 ama
 amah
@@ -764,12 +769,15 @@ bitty
 blade
 blae
 blag
+blain
+blains
 blam
 bland
 blank
 blanked
 blase
 blat
+blate
 blaw
 blear
 blears
@@ -785,6 +793,7 @@ blet
 blew
 blip
 blob
+bloc
 blouse
 blouses
 blue
@@ -812,6 +821,8 @@ boho
 boil
 boils
 boing
+bola
+bolas
 bole
 boles
 boll
@@ -994,6 +1005,7 @@ caging
 caid
 caids
 cain
+cains
 cairn
 caky
 cal
@@ -1001,6 +1013,8 @@ calamar
 calamary
 calcimine
 calcine
+calculate
+calculates
 caleche
 calk
 call
@@ -1087,6 +1101,7 @@ carse
 casa
 case
 cased
+caseic
 casein
 cases
 cashoo
@@ -1097,6 +1112,7 @@ cassis
 cast
 caste
 cat
+catalo
 catch
 cate
 cater
@@ -1321,6 +1337,7 @@ coast
 coat
 coati
 cob
+cobs
 coca
 cocain
 cock
@@ -1363,6 +1380,7 @@ coins
 coir
 col
 cola
+colas
 cold
 cole
 coled
@@ -4271,6 +4289,7 @@ lobe
 lobed
 lobo
 lobos
+lobs
 loc
 loca
 local
@@ -4287,6 +4306,7 @@ locis
 lock
 locs
 locular
+loculate
 locule
 lode
 lodicule
@@ -5291,6 +5311,8 @@ obi
 obia
 obis
 obit
+oblate
+oblates
 obol
 obole
 oboles
@@ -6721,6 +6743,7 @@ sabine
 sabler
 sabs
 sac
+sacculate
 sack
 sacker
 sacking
@@ -6747,6 +6770,7 @@ sajou
 sal
 salaam
 salad
+salat
 sale
 sales
 sall
@@ -7184,6 +7208,7 @@ skip
 skis
 skol
 skols
+slain
 slam
 slams
 slap
@@ -7636,8 +7661,10 @@ taj
 tajes
 tala
 talar
+talas
 talc
 talced
+talcs
 tale
 taler
 talers
@@ -7804,6 +7831,7 @@ terret
 terroir
 terry
 tes
+tesla
 test
 tests
 tet

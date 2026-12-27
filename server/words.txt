@@ -2194,6 +2194,7 @@ albuterol
 alcaeus
 alcahest
 alcaic
+alcaics
 alcalde
 alcalescent
 alcapton
@@ -2722,6 +2723,7 @@ altruistic
 altruistically
 alts
 alula
+alulae
 alular
 alum
 alumbloom
@@ -9162,13 +9164,13 @@ blads
 blady
 blae
 blaeberry
-blaes
 blaff
 blag
 blags
 blah
 blahs
 blain
+blains
 blake
 blam
 blamable
@@ -9657,7 +9659,6 @@ bobsleigh
 bobtail
 bobtailed
 bobwhite
-bocca
 boccaccio
 bocce
 bocci
@@ -11991,7 +11992,6 @@ calabria
 calabura
 caladenia
 caladium
-calais
 calamagrostis
 calamar
 calamari
@@ -12038,6 +12038,7 @@ calculability
 calculable
 calculate
 calculated
+calculates
 calculating
 calculatingly
 calculation
@@ -13102,6 +13103,7 @@ caseate
 casebook
 cased
 caseful
+caseic
 casein
 casement
 caseous
@@ -13230,6 +13232,7 @@ catalectic
 catalepsy
 cataleptic
 catalexis
+catalo
 catalog
 cataloger
 catalogue
@@ -15311,7 +15314,6 @@ cirrus
 cirsium
 cis
 cisalpine
-cisc
 cisco
 cislunar
 cismontane
@@ -15396,7 +15398,6 @@ cladophyll
 cladorhyncus
 cladrastis
 clads
-claes
 claforan
 clag
 clags
@@ -16009,6 +16010,7 @@ cobol
 cobot
 cobra
 cobras
+cobs
 cobweb
 cobwebby
 cobza
@@ -41277,7 +41279,6 @@ irtish
 irtysh
 irving
 irvingia
-isaac
 isabella
 isaiah
 isanemone
@@ -45906,6 +45907,7 @@ lobos
 lobotes
 lobotidae
 lobotomy
+lobs
 lobscouse
 lobscuse
 lobster
@@ -45982,6 +45984,7 @@ locos
 locoweed
 locs
 locular
+loculate
 locule
 loculus
 locum
@@ -46471,7 +46474,6 @@ lubricity
 lubumbashi
 lucania
 lucanidae
-lucas
 luce
 lucent
 lucerne
@@ -54637,6 +54639,7 @@ objurgation
 oblanceolate
 oblate
 oblateness
+oblates
 oblation
 obligate
 obligated
@@ -68678,7 +68681,6 @@ saccharinity
 saccharomyces
 saccharose
 saccharum
-sacco
 sacculate
 sacculated
 saccule
@@ -78110,7 +78112,6 @@ szechuan
 szechwan
 szell
 szilard
-taals
 taata
 tab
 tabac
