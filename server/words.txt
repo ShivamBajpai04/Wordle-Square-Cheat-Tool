@@ -12,7 +12,6 @@ aardvark
 aardwolf
 aargh
 aarhus
-aarti
 aas
 aba
 abaca
@@ -1490,6 +1489,7 @@ aesthetics
 aestival
 aestivate
 aestivation
+aetatis
 aether
 aethionema
 aethusa
@@ -5298,7 +5298,6 @@ artillerywoman
 artiodactyl
 artiodactyla
 artiodactylous
-artis
 artisan
 artist
 artiste
@@ -5310,7 +5309,6 @@ artless
 artlessly
 artlessness
 artocarpus
-artois
 arts
 artsakh
 artsd
@@ -52544,7 +52542,6 @@ nationally
 nationhood
 nations
 nationwide
-natis
 native
 natively
 nativeness
@@ -56056,12 +56053,10 @@ ostracod
 ostracoda
 ostracoderm
 ostracodermi
-ostrava
 ostrea
 ostreidae
 ostrich
 ostrogoth
-ostrya
 ostryopsis
 ostwald
 ostyak
@@ -56070,7 +56065,6 @@ otaku
 otalgia
 otaria
 otariidae
-otary
 othello
 other
 othering
@@ -75481,7 +75475,6 @@ starlight
 starlike
 starling
 starlit
-starn
 starr
 starred
 starring
@@ -75503,7 +75496,6 @@ starved
 starveling
 starving
 starwort
-stary
 stash
 stasis
 stat
@@ -76222,6 +76214,7 @@ stratosphere
 stratum
 stratus
 strauss
+stravage
 stravinskian
 stravinsky
 stravinskyan
@@ -78513,6 +78506,7 @@ tangshan
 tanguy
 tangy
 tanhs
+tanist
 tank
 tanka
 tankage
@@ -78562,7 +78556,6 @@ tanzim
 tao
 taoiseach
 taoism
-taoist
 taos
 tap
 tapa
@@ -78735,13 +78728,13 @@ tasty
 tat
 tatahumara
 tatar
-tatary
 tate
 tater
 tates
 taths
 tatouay
 tats
+tatsoi
 tatted
 tatter
 tatterdemalion
@@ -85939,7 +85932,6 @@ vanquishable
 vanquisher
 vans
 vantage
-vants
 vanuatu
 vanzetti
 vape

@@ -90,6 +90,7 @@ aecia
 aeon
 aerier
 aero
+aetatis
 afar
 afars
 afferent
@@ -104,6 +105,7 @@ again
 agamic
 agape
 agapeic
+agate
 agaze
 age
 aged
@@ -357,6 +359,7 @@ antifa
 antigay
 anting
 antiquary
+antis
 antres
 ants
 anuresis
@@ -451,6 +454,8 @@ arson
 art
 artal
 artel
+artist
+artiste
 arts
 arty
 arum
@@ -514,6 +519,7 @@ auto
 autologous
 ava
 avant
+avatar
 avaunt
 averter
 averters
@@ -2899,6 +2905,7 @@ genus
 geode
 geodes
 geoid
+geostationary
 geotechnical
 gerah
 germ
@@ -5241,6 +5248,8 @@ nosy
 not
 nota
 notal
+notary
+notate
 note
 nother
 notice
@@ -6235,9 +6244,14 @@ ratel
 rater
 rates
 rath
+ratio
+ration
+ratios
 rato
 ratoon
+ratos
 rats
+ravage
 ravers
 ravier
 ravioli
@@ -7182,6 +7196,7 @@ sisals
 sises
 sister
 sit
+sitar
 sitcom
 site
 sites
@@ -7469,6 +7484,7 @@ sri
 sris
 stab
 stag
+stage
 stalag
 stan
 stanch
@@ -7477,6 +7493,9 @@ stare
 stares
 stat
 state
+statin
+station
+stationary
 staved
 staw
 stay
@@ -7501,6 +7520,7 @@ stir
 stiver
 stoa
 stoae
+stoat
 stob
 stole
 stonily
@@ -7512,6 +7532,8 @@ stot
 stotin
 stoup
 stow
+stravage
+stray
 streps
 strew
 strive
@@ -7685,6 +7707,7 @@ tan
 tang
 tanga
 tangy
+tanist
 tank
 tankas
 tanker
@@ -7717,6 +7740,7 @@ tatar
 tate
 tater
 tats
+tatsoi
 tau
 taunt
 tauon
@@ -8412,11 +8436,13 @@ vanes
 vang
 vanish
 vans
+vantage
 var
 vara
 varec
 varier
 vars
+vary
 vas
 vase
 vats
@@ -8574,6 +8600,7 @@ volt
 volts
 voluminous
 voluminously
+votary
 vote
 voter
 voters
