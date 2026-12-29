@@ -13,6 +13,7 @@ abets
 able
 abled
 ables
+ablush
 ably
 abri
 abs
@@ -568,6 +569,7 @@ bag
 bags
 bah
 bail
+bait
 bal
 balata
 balatas
@@ -730,6 +732,7 @@ bike
 bile
 biles
 bilge
+bilk
 bill
 bin
 bind
@@ -798,14 +801,20 @@ blesses
 blet
 blew
 blip
+blips
 blob
 bloc
 blouse
 blouses
+blub
+blubs
 blue
+blues
+bluesy
 bluet
 blunt
 blur
+blush
 boa
 boar
 board
@@ -929,12 +938,16 @@ brutal
 brutalization
 brutalizations
 bruting
+bubs
 buck
 bucket
 bucketful
 bud
 buds
 bugs
+bulb
+bulbil
+bulbs
 bulge
 bulger
 bull
@@ -958,6 +971,7 @@ burs
 bus
 buses
 bush
+bushel
 bushing
 bushings
 busing
@@ -973,6 +987,7 @@ busy
 bute
 butle
 butled
+butles
 buts
 buttled
 buttonholed
@@ -3469,6 +3484,8 @@ hose
 hosel
 hosen
 hosey
+hospitable
+hospitably
 host
 hosta
 hots
@@ -3486,6 +3503,7 @@ howls
 hows
 hoya
 hoys
+hubs
 huck
 hucks
 hue
@@ -3500,6 +3518,7 @@ huns
 hurt
 hurter
 hurts
+hush
 husk
 husking
 huskings
@@ -4175,6 +4194,7 @@ lewk
 lex
 ley
 leys
+liable
 liana
 liane
 lianes
@@ -4255,7 +4275,9 @@ lipa
 lipas
 lipe
 lipo
+lipos
 lipper
+lips
 lira
 lire
 liri
@@ -4394,6 +4416,8 @@ lowed
 lower
 lowers
 lows
+lube
+lubes
 lubric
 lubrical
 lubricating
@@ -4437,6 +4461,7 @@ lure
 lurex
 luring
 lurk
+lush
 lust
 lute
 lutea
@@ -5890,6 +5915,7 @@ pled
 pleiad
 pleon
 plex
+pliable
 plie
 plier
 plisse
@@ -6060,8 +6086,10 @@ psst
 psylla
 ptui
 pube
+pubes
 pubis
 public
+pubs
 puce
 puck
 puds
@@ -6071,6 +6099,7 @@ puke
 pula
 pule
 puler
+pules
 puli
 pull
 pullet
@@ -7065,6 +7094,7 @@ sheeve
 shelf
 shell
 sheller
+shelta
 shelve
 shelver
 shen
@@ -7098,6 +7128,7 @@ shone
 shoo
 shool
 shools
+shop
 shorl
 shorls
 shot
@@ -7108,6 +7139,7 @@ shtetl
 shtum
 shtup
 shuck
+shul
 shun
 shuns
 shura
@@ -7469,15 +7501,19 @@ spin
 spinous
 spins
 spire
+spit
 splint
+split
 sponge
 spoon
 spoons
 spore
 sprig
 spring
+spue
 spun
 spunk
+sputa
 squad
 squall
 sri
@@ -7558,6 +7594,7 @@ sublease
 subleases
 sublessee
 subs
+subtle
 succinyl
 suck
 sucker
@@ -7959,6 +7996,8 @@ tints
 tiny
 tip
 tipper
+tips
+tipsy
 tire
 tired
 tires
@@ -8195,6 +8234,9 @@ tsuba
 tsubo
 tuba
 tubal
+tube
+tubes
+tubs
 tuck
 tucked
 tucket
@@ -8206,6 +8248,7 @@ tui
 tuile
 tuis
 tule
+tules
 tulle
 tum
 tump
@@ -8223,6 +8266,7 @@ tunicae
 tunics
 tuning
 tuns
+tups
 turban
 turbans
 turbo

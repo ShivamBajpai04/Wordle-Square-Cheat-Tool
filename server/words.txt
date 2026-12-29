@@ -182,6 +182,7 @@ ablism
 abloom
 ablow
 abls
+ablush
 ablution
 ablutionary
 ably
@@ -2049,7 +2050,6 @@ ait
 aitch
 aitchbone
 aits
-aitus
 aiver
 aixes
 aiyee
@@ -9554,6 +9554,7 @@ bluest
 bluestem
 bluestocking
 bluestone
+bluesy
 bluet
 bluethroat
 bluetick
@@ -11140,6 +11141,7 @@ bubby
 buber
 bubo
 bubonic
+bubs
 bubulcus
 bubus
 buccal
@@ -11645,6 +11647,7 @@ butes
 butle
 butled
 butler
+butles
 butoh
 buts
 butsu
@@ -37706,8 +37709,8 @@ hubble
 hubbub
 hubby
 hubcap
-hubel
 hubris
+hubs
 huck
 huckaback
 huckleberry
@@ -37758,7 +37761,6 @@ huji
 hukou
 hula
 hulas
-hules
 hulk
 hulking
 hulks
@@ -37966,7 +37968,6 @@ hut
 hutch
 hutchins
 hutchinson
-hutia
 hutment
 huts
 hutton
@@ -45648,6 +45649,7 @@ lippmann
 lippy
 lipread
 lipreading
+lips
 lipscomb
 lipstick
 liquaemin
@@ -63415,7 +63417,6 @@ pseudotsuga
 pseudovariola
 pseudowintera
 pshaw
-pshut
 psi
 psidium
 psilocin
@@ -63607,7 +63608,7 @@ publishable
 published
 publisher
 publishing
-pubsy
+pubs
 pucan
 puccini
 puccinia
@@ -71649,6 +71650,7 @@ shellflower
 shelling
 shellproof
 shells
+shelta
 shelter
 shelterbelt
 sheltered
@@ -72081,7 +72083,6 @@ shtikl
 shtum
 shtup
 shua
-shuba
 shuck
 shucks
 shudder
@@ -72095,7 +72096,7 @@ shuffler
 shuffling
 shufti
 shuha
-shule
+shul
 shuln
 shuls
 shumac
@@ -75108,7 +75109,6 @@ spued
 spuer
 spues
 spugs
-spule
 spume
 spumy
 spun
@@ -82324,6 +82324,7 @@ tubful
 tubing
 tubman
 tubocurarine
+tubs
 tubular
 tubule
 tubulidentata
