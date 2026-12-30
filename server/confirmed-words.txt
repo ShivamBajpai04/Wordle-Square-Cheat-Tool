@@ -169,6 +169,7 @@ airman
 airn
 airs
 airt
+airy
 ais
 aisle
 aisled
@@ -918,11 +919,18 @@ bree
 bregma
 bren
 brens
+brew
+brews
 brie
 brier
 brin
+brio
 bris
 bro
+broey
+broil
+brome
+bromelia
 bromin
 bromins
 broo
@@ -2264,6 +2272,7 @@ email
 eme
 emend
 emerita
+emery
 emes
 emic
 emigre
@@ -2417,6 +2426,8 @@ evoke
 evoked
 evulse
 ewe
+ewer
+ewers
 ewes
 exact
 exaction
@@ -2454,6 +2465,7 @@ eyas
 eye
 eyed
 eyer
+eyers
 eyne
 eyre
 eyres
@@ -3710,6 +3722,7 @@ ired
 ireless
 ires
 irid
+irks
 iron
 irone
 ironed
@@ -3894,6 +3907,7 @@ kill
 kilned
 kilo
 kilometer
+kilometers
 kilometre
 kilos
 kilt
@@ -3917,6 +3931,7 @@ kips
 kir
 kirmess
 kirn
+kirs
 kis
 kiss
 kist
@@ -3960,6 +3975,7 @@ koto
 krai
 krauts
 kray
+krewe
 kris
 krone
 kronen
@@ -4008,6 +4024,7 @@ lair
 laird
 laired
 lairs
+lairy
 laity
 lake
 lall
@@ -4383,6 +4400,7 @@ lord
 lorded
 lore
 lorn
+lory
 lose
 losel
 losels
@@ -4721,6 +4739,8 @@ mere
 merge
 merges
 merit
+merk
+merks
 merl
 merls
 mes
@@ -4744,7 +4764,10 @@ metallically
 metals
 mete
 meted
+meteor
+meteors
 meter
+meters
 meth
 metica
 metical
@@ -4755,6 +4778,7 @@ metre
 metro
 mew
 mewing
+mews
 mhos
 miaou
 miaous
@@ -4877,7 +4901,10 @@ mogs
 moi
 moil
 moiled
+moiler
+moilers
 moira
+moire
 moist
 moisten
 moke
@@ -4931,10 +4958,12 @@ mor
 mora
 morae
 more
+morel
 morgan
 morn
 morph
 morphs
+mors
 mort
 mortgage
 mortgagee
@@ -5407,6 +5436,7 @@ oiks
 oil
 oiled
 oiler
+oilers
 oilman
 oils
 oily
@@ -5444,6 +5474,7 @@ omen
 omened
 omens
 omer
+omers
 omerta
 ominous
 ominously
@@ -5597,6 +5628,7 @@ owse
 oxen
 oxer
 oyer
+oyers
 oyes
 pac
 paca
@@ -6439,6 +6471,7 @@ renos
 rent
 rente
 rents
+reoil
 reorg
 rep
 repass
@@ -6519,6 +6552,7 @@ revotes
 revs
 revue
 revues
+rewet
 rewon
 rez
 rezes
@@ -6558,6 +6592,7 @@ rigs
 rile
 riled
 riles
+riley
 rilievo
 rill
 rille
@@ -7253,8 +7288,10 @@ skin
 skins
 skip
 skis
+skoal
 skol
 skols
+skry
 slain
 slam
 slams
@@ -7473,9 +7510,11 @@ souse
 souser
 souslik
 sower
+sowers
 sows
 soy
 soya
+soys
 sozin
 sozine
 sozines
@@ -7664,6 +7703,8 @@ swag
 swam
 swan
 swang
+sweer
+sweet
 swig
 swigs
 swing
@@ -7844,6 +7885,7 @@ tele
 teles
 telework
 telex
+telia
 telic
 telically
 tell
@@ -8915,6 +8957,8 @@ yen
 yeoman
 yep
 yer
+yerk
+yerks
 yes
 yet
 yeti
@@ -8953,6 +8997,7 @@ youse
 yow
 yowe
 yowed
+yows
 yuan
 yulan
 yule

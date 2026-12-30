@@ -1952,7 +1952,6 @@ ail
 ailanthus
 ailed
 aileron
-ailey
 ailing
 ailment
 ails
@@ -10679,7 +10678,6 @@ breed
 breeder
 breeding
 breeds
-breem
 breer
 brees
 breeze
@@ -10690,7 +10688,6 @@ bregma
 bregmatic
 breid
 breiz
-breme
 bremen
 bremerhaven
 bren
@@ -10719,7 +10716,6 @@ brewery
 brewing
 brewpub
 brews
-breys
 brezhnev
 briar
 briard
@@ -10790,7 +10786,6 @@ brigit
 brigs
 brihaspati
 briki
-briks
 brill
 brilliance
 brilliancy
@@ -10904,6 +10899,7 @@ brock
 brocket
 brockhouse
 brodiaea
+broey
 brogan
 brogh
 broglie
@@ -27053,7 +27049,6 @@ eroded
 eroding
 erodium
 erogenous
-erolia
 eros
 erose
 erosion
@@ -41162,6 +41157,7 @@ iritic
 iritis
 irk
 irked
+irks
 irksome
 iroko
 iron
@@ -43001,7 +42997,6 @@ kikladhes
 kikoi
 kildeer
 kilderkin
-kiley
 kilig
 kilim
 kilimanjaro
@@ -43030,6 +43025,7 @@ kilohertz
 kiloliter
 kilolitre
 kilometer
+kilometers
 kilometrage
 kilometre
 kilos
@@ -43160,6 +43156,7 @@ kirn
 kirns
 kirpan
 kirri
+kirs
 kirsch
 kirtle
 kis
@@ -43528,7 +43525,6 @@ krennerite
 krewe
 krigia
 krill
-kriol
 kris
 krishna
 krishnaism
@@ -43890,7 +43886,6 @@ laics
 laid
 laide
 laigh
-laiks
 lain
 lair
 laird
@@ -45681,7 +45676,6 @@ lire
 liri
 liriodendron
 liriope
-lirks
 lirot
 lis
 lisboa
@@ -46013,7 +46007,6 @@ lodz
 loess
 loesses
 loestrin
-loewe
 loewi
 lofortyx
 lofoten
@@ -48725,7 +48718,6 @@ meekly
 meekness
 meerestone
 meerkat
-meers
 meerschaum
 meet
 meeter
@@ -48859,7 +48851,6 @@ meleagrididae
 meleagris
 melee
 melena
-melia
 meliaceae
 melic
 melicocca
@@ -49158,7 +49149,6 @@ mericarp
 merida
 meridian
 meridional
-meril
 meringue
 merino
 meriones
@@ -49173,6 +49163,7 @@ meritorious
 meritoriously
 meritoriousness
 merits
+merk
 merks
 merl
 merlangus
@@ -49202,7 +49193,6 @@ merriness
 merry
 merrymaker
 merrymaking
-mersk
 mertensia
 merthiolate
 merton
@@ -49396,6 +49386,7 @@ meteorological
 meteorologically
 meteorologist
 meteorology
+meteors
 meteortropism
 meter
 meters
@@ -49500,7 +49491,6 @@ mevacor
 meved
 mew
 mewed
-mewer
 mewing
 mewl
 mewls
@@ -50596,7 +50586,6 @@ modulo
 modulus
 modus
 moehringia
-moers
 mofo
 mofos
 mog
@@ -50632,6 +50621,8 @@ moi
 moiety
 moil
 moiled
+moiler
+moilers
 moils
 moira
 moirae
@@ -51183,7 +51174,6 @@ mordva
 mordvin
 mordvinian
 more
-moree
 moreen
 morel
 morello
@@ -51197,7 +51187,6 @@ morgantown
 morgen
 morgue
 morgy
-moria
 moribund
 morion
 morley
@@ -55085,6 +55074,7 @@ oilcan
 oilcloth
 oiled
 oiler
+oilers
 oilfield
 oilfish
 oiliness
@@ -68272,7 +68262,6 @@ royalist
 royally
 royals
 royalty
-royet
 royne
 royst
 roystonea
@@ -72865,6 +72854,7 @@ skreak
 skreigh
 skrik
 skroo
+skry
 skua
 skuas
 skugs
@@ -74276,6 +74266,7 @@ sowbread
 sowce
 sowed
 sower
+sowers
 sowff
 sowfs
 sowing
@@ -74296,6 +74287,7 @@ soyas
 soybean
 soyle
 soymilk
+soys
 soyuz
 sozin
 sozine
@@ -77655,7 +77647,6 @@ swedenborg
 swedish
 swedishness
 sweed
-sweel
 sweep
 sweeper
 sweeping
@@ -78068,7 +78059,6 @@ syphon
 syphs
 syracuse
 syren
-syria
 syrian
 syringa
 syringe
@@ -79568,7 +79558,6 @@ teutonist
 tevere
 tew
 tewed
-tewel
 tewit
 tewkesbury
 tews
@@ -89577,6 +89566,7 @@ yer
 yerba
 yerds
 yerevan
+yerk
 yerkes
 yerks
 yersin
@@ -89719,7 +89709,6 @@ yopos
 yoppo
 yore
 yores
-yorks
 yorkshire
 yorktown
 yorps
@@ -89754,6 +89743,7 @@ yowes
 yowie
 yowl
 yowls
+yows
 yowsa
 yowza
 yoyos
