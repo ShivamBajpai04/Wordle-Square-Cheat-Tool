@@ -13622,6 +13622,7 @@ cellulosid
 celly
 celom
 celoma
+celoms
 celosia
 cels
 celsius
@@ -22163,6 +22164,7 @@ dhikr
 dhobi
 dhodhekanisos
 dhole
+dholes
 dholl
 dhoni
 dhoti
@@ -25897,7 +25899,6 @@ embothrium
 embouchure
 embow
 embower
-embox
 embrace
 embracement
 embracing
@@ -25945,6 +25946,7 @@ emeside
 emesis
 emetic
 emetrol
+emeu
 emeus
 emic
 emics
@@ -27934,6 +27936,7 @@ exogen
 exogenic
 exogenous
 exome
+exomes
 exomphalos
 exon
 exonerate
@@ -36920,6 +36923,7 @@ hobnail
 hobnailed
 hobnob
 hobo
+hoboed
 hoboes
 hobos
 hock
@@ -37132,6 +37136,8 @@ homeric
 homeroom
 homers
 homes
+homeschool
+homeschooled
 homesick
 homesickness
 homespun
@@ -37673,7 +37679,6 @@ hows
 howso
 hox
 hoxed
-hoxes
 hoy
 hoya
 hoyas
@@ -45013,7 +45018,6 @@ leucadendron
 leucaemia
 leucaena
 leucanthemum
-leuch
 leucin
 leucine
 leuciscus
@@ -49486,7 +49490,6 @@ mettlesome
 mettlesomeness
 metycaine
 meums
-meuse
 mevacor
 meved
 mew
@@ -50481,7 +50484,7 @@ mobility
 mobilization
 mobilize
 mobius
-moble
+mobled
 moblike
 mobocracy
 mobos
@@ -50669,7 +50672,6 @@ moldovan
 molds
 moldy
 mole
-molech
 molecular
 molecule
 molehill
@@ -56677,6 +56679,7 @@ oxeas
 oxen
 oxer
 oxers
+oxes
 oxeye
 oxford
 oxheart
@@ -69805,7 +69808,6 @@ schemer
 scheming
 schemozzle
 schenectady
-scheol
 scherzo
 scheuchzeriaceae
 schiaparelli
@@ -69901,6 +69903,7 @@ schoolboyish
 schoolchild
 schoolcraft
 schooldays
+schooled
 schoolfellow
 schoolfriend
 schoolgirl

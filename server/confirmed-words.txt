@@ -793,6 +793,7 @@ blear
 blears
 bleat
 bleb
+blech
 bled
 bleep
 blend
@@ -862,6 +863,7 @@ boning
 bonita
 bonitos
 bony
+booed
 boor
 boors
 boos
@@ -890,6 +892,7 @@ bouse
 bouses
 bow
 bower
+boxes
 boxy
 boyars
 boyo
@@ -1179,6 +1182,8 @@ cella
 celli
 cello
 celly
+celom
+celoms
 cels
 celt
 cent
@@ -1246,6 +1251,7 @@ cheat
 chef
 chem
 chemo
+chems
 chi
 chia
 chid
@@ -1802,12 +1808,14 @@ delt
 delusory
 deme
 dement
+demes
 demigod
 demigoddess
 demigods
 deminer
 demit
 demo
+demob
 demode
 demoded
 demoed
@@ -1834,6 +1842,7 @@ deriving
 derm
 derma
 desalt
+desex
 deshi
 desi
 desis
@@ -1869,6 +1878,8 @@ dextrously
 dexy
 dey
 deys
+dhole
+dholes
 dial
 diazo
 dib
@@ -2274,6 +2285,8 @@ emend
 emerita
 emery
 emes
+emeu
+emeus
 emic
 emigre
 emir
@@ -2446,6 +2459,8 @@ exine
 exing
 exit
 exited
+exome
+exomes
 exon
 expats
 exsert
@@ -3310,6 +3325,7 @@ hem
 hematal
 hematic
 heme
+hemes
 hemic
 hemin
 hemins
@@ -3414,6 +3430,8 @@ hoarse
 hoax
 hob
 hobo
+hoboed
+hoboes
 hock
 hocked
 hocker
@@ -3433,6 +3451,7 @@ hoke
 hoked
 hokier
 hole
+holed
 holes
 holey
 holing
@@ -3440,6 +3459,7 @@ holk
 holked
 holm
 holme
+holmes
 holms
 holo
 holos
@@ -3451,8 +3471,11 @@ holy
 homa
 homas
 home
+homed
 homely
 homes
+homeschool
+homeschooled
 homey
 homeys
 homs
@@ -4434,6 +4457,7 @@ lowed
 lower
 lowers
 lows
+loxes
 lube
 lubes
 lubric
@@ -4883,6 +4907,7 @@ mity
 moa
 moan
 moas
+mobled
 mobs
 moc
 mock
@@ -5376,6 +5401,8 @@ obis
 obit
 oblate
 oblates
+oboe
+oboes
 obol
 obole
 oboles
@@ -5496,6 +5523,7 @@ ontic
 onto
 onus
 onyx
+oohed
 oohs
 oomiak
 oomiaks
@@ -5627,6 +5655,7 @@ owner
 owse
 oxen
 oxer
+oxes
 oyer
 oyers
 oyes
@@ -6936,6 +6965,9 @@ scend
 scends
 scenic
 scenical
+scheme
+school
+schooled
 schuss
 schussing
 scone
@@ -6980,6 +7012,7 @@ seel
 seels
 seely
 seem
+seemed
 seeming
 seemings
 seems
@@ -7024,6 +7057,7 @@ seller
 selles
 sels
 seme
+semee
 semi
 semis
 semple
@@ -7635,6 +7669,7 @@ sublessee
 subs
 subtle
 succinyl
+such
 suck
 sucker
 suckier
