@@ -292,6 +292,8 @@ amity
 amnic
 amnio
 among
+amorous
+amorously
 amp
 amping
 ample
@@ -549,6 +551,7 @@ axle
 axles
 axman
 axon
+ayah
 aye
 ayes
 ayin
@@ -2322,6 +2325,8 @@ enlarges
 ennead
 enol
 enorm
+enormous
+enormously
 enow
 ens
 ensue
@@ -3282,6 +3287,7 @@ hater
 hath
 hats
 haunt
+hausen
 haut
 haute
 hauter
@@ -3289,11 +3295,13 @@ havarti
 haw
 hawk
 hayey
+hays
 haywire
 head
 headgear
 heady
 heal
+heals
 hear
 hears
 heart
@@ -3561,6 +3569,7 @@ husks
 hut
 huts
 hyla
+hylas
 hymen
 hymn
 hyoid
@@ -4517,6 +4526,7 @@ luxe
 luxes
 luxest
 lyart
+lyase
 lye
 lyes
 lying
@@ -4656,6 +4666,7 @@ math
 matin
 mats
 maun
+mausy
 maut
 mavie
 mavies
@@ -4672,6 +4683,7 @@ may
 maya
 mayan
 mayas
+mayhem
 maying
 mayo
 mayos
@@ -4755,6 +4767,7 @@ mentor
 mentos
 menu
 meou
+meous
 meow
 merc
 merde
@@ -4968,6 +4981,7 @@ mood
 moods
 mook
 mool
+moon
 moor
 moos
 moose
@@ -4986,6 +5000,7 @@ more
 morel
 morgan
 morn
+moron
 morph
 morphs
 mors
@@ -5005,6 +5020,8 @@ motey
 mots
 mott
 motts
+moue
+moues
 mould
 mouldy
 moult
@@ -5014,6 +5031,7 @@ mournful
 mournfully
 mouse
 moused
+mousy
 move
 moves
 moxa
@@ -6711,6 +6729,7 @@ rolls
 rom
 roman
 romano
+romeo
 romp
 rompish
 romps
@@ -6764,6 +6783,7 @@ rotos
 rots
 rotte
 roue
+rouen
 roues
 roup
 roupet
@@ -7074,6 +7094,7 @@ sengi
 senhor
 senhors
 senna
+senor
 sense
 sensed
 senses
@@ -8432,6 +8453,7 @@ undo
 undoes
 undos
 undy
+uneasy
 unfed
 unhasp
 unhinge

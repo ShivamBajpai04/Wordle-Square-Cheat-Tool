@@ -35144,7 +35144,6 @@ haloragaceae
 haloragidaceae
 halos
 halothane
-halse
 halsh
 halt
 halted
@@ -35623,8 +35622,6 @@ haunt
 haunted
 haunting
 haunts
-hausa
-hause
 hausen
 hausmannite
 haussa
@@ -47219,7 +47216,6 @@ mahabharatam
 mahabharatum
 mahagauri
 mahagua
-mahal
 mahan
 maharaja
 maharajah
@@ -47234,7 +47230,6 @@ mahayuga
 mahdi
 mahdism
 mahdist
-mahem
 mahgrib
 mahican
 mahimahi
@@ -50455,7 +50450,6 @@ mniaceae
 mnium
 moa
 moaky
-moals
 moan
 moana
 moaner
@@ -53581,7 +53575,6 @@ nodulose
 nodus
 noel
 noels
-noema
 noeme
 noes
 noesis
@@ -54063,7 +54056,6 @@ norks
 norlestrin
 norlutin
 norm
-norma
 normal
 normalcy
 normalisation
@@ -55222,7 +55214,6 @@ olympics
 olympism
 olympus
 oma
-omaha
 omas
 omasa
 omasum
@@ -55382,7 +55373,6 @@ onychosis
 onymous
 onyx
 onyxis
-ooaas
 oobit
 oocyte
 oodle
@@ -67966,7 +67956,6 @@ rondel
 rondelet
 rondo
 roneograph
-rones
 ronin
 rontgen
 ronuk
@@ -68610,7 +68599,6 @@ ryugi
 ryukyuan
 ryus
 saags
-saame
 saami
 saarinen
 sab
@@ -70379,7 +70367,6 @@ sealer
 sealing
 seals
 sealskin
-sealyham
 seam
 seaman
 seamanlike
