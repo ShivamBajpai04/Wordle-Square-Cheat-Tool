@@ -1690,5 +1690,17 @@
     "precision": 92.3,
     "dictionaryAdded": 10,
     "dictionaryRemoved": 7
+  },
+  {
+    "date": "2027-01-01",
+    "totalActual": 60,
+    "totalPredicted": 73,
+    "hits": 60,
+    "missed": 0,
+    "falsePositives": 13,
+    "recall": 100,
+    "precision": 82.2,
+    "dictionaryAdded": 0,
+    "dictionaryRemoved": 13
   }
 ]
