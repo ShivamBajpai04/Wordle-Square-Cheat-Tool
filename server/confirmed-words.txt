@@ -429,6 +429,7 @@ aria
 arie
 aril
 ariled
+arise
 arks
 arm
 armet
@@ -716,6 +717,8 @@ bevellers
 bevels
 bevy
 beys
+biali
+bialis
 bialy
 bias
 biased
@@ -727,6 +730,7 @@ bidi
 bids
 bield
 bier
+biers
 bifid
 bifidly
 big
@@ -764,6 +768,8 @@ birle
 biro
 biros
 birr
+birria
+birrias
 birrs
 bis
 bise
@@ -905,13 +911,17 @@ bra
 brae
 braes
 brag
+brail
 brain
+brainy
 braise
 bran
 brans
 brant
 brantail
 bras
+brasil
+brasilin
 brat
 brats
 bravas
@@ -922,14 +932,21 @@ bream
 breams
 bred
 bree
+brees
 bregma
 bren
 brens
 brew
 brews
+briar
+briars
 brie
 brier
+bries
+brill
+brilliancy
 brin
+briny
 brio
 bris
 bro
@@ -1290,6 +1307,7 @@ cider
 ciders
 cig
 cigar
+cilia
 cimex
 cinder
 cine
@@ -1298,6 +1316,8 @@ cines
 cion
 circa
 cire
+cires
+cirri
 cis
 cist
 cisted
@@ -1576,8 +1596,11 @@ creole
 cress
 crew
 cria
+crias
 crib
+cribs
 cried
+cries
 criminal
 criminalize
 criminalized
@@ -3754,6 +3777,7 @@ ired
 ireless
 ires
 irid
+iris
 irks
 iron
 irone
@@ -4093,6 +4117,7 @@ lares
 large
 larges
 lari
+laris
 larn
 larns
 larnt
@@ -4103,6 +4128,7 @@ las
 lase
 lased
 laser
+lasers
 lases
 lash
 lass
@@ -4244,11 +4270,13 @@ lex
 ley
 leys
 liable
+liaise
 liana
 liane
 lianes
 liang
 liar
+liars
 lias
 lib
 libel
@@ -4328,6 +4356,7 @@ lipos
 lipper
 lips
 lira
+liras
 lire
 liri
 lis
@@ -5241,6 +5270,7 @@ nifty
 nigh
 nighing
 nihil
+nill
 nils
 nim
 nimbi
@@ -6283,6 +6313,7 @@ rail
 railed
 railman
 rain
+rainy
 rais
 raise
 raja
@@ -6540,6 +6571,7 @@ reps
 republic
 requalified
 res
+resail
 resat
 reseau
 reseaux
@@ -6548,6 +6580,7 @@ reseen
 resend
 reses
 resh
+resilin
 resin
 resinate
 resiny
@@ -6900,6 +6933,7 @@ salad
 salat
 sale
 sales
+salic
 sall
 sally
 salmi
@@ -6928,6 +6962,7 @@ sap
 sapid
 sard
 sards
+saree
 sari
 sarin
 sarins
@@ -7114,6 +7149,7 @@ ser
 sera
 serac
 serai
+serail
 seral
 serape
 serapes
@@ -7239,6 +7275,7 @@ shutes
 shuts
 shy
 sial
+sialic
 sials
 sib
 sibs
@@ -7270,6 +7307,7 @@ silanes
 sild
 silds
 silk
+sill
 silo
 silos
 silt
@@ -9029,6 +9067,7 @@ yipe
 yipes
 yird
 yirr
+yirrs
 ylem
 ylems
 yobs

@@ -2503,10 +2503,8 @@ alligator
 alligatored
 alligatorfish
 alligatoridae
-allin
 allionia
 allioniaceae
-allis
 alliterate
 alliteration
 alliterative
@@ -8034,7 +8032,6 @@ being
 beingness
 beings
 beirut
-beisa
 bejel
 bejewel
 bekah
@@ -8284,7 +8281,6 @@ berberis
 berbers
 berbery
 berceuse
-bercy
 bereave
 bereaved
 bereavement
@@ -8300,7 +8296,6 @@ bergman
 bergs
 bergson
 bergsonism
-beria
 beriberi
 berit
 berith
@@ -8510,6 +8505,7 @@ bhutani
 bhuts
 biach
 biali
+bialis
 bialy
 bialystoker
 biannual
@@ -8963,6 +8959,8 @@ biro
 biros
 birr
 birretta
+birria
+birrias
 birrs
 birse
 birsy
@@ -10540,6 +10538,7 @@ brashness
 brasier
 brasil
 brasilia
+brasilin
 brasov
 brass
 brassard
@@ -10720,6 +10719,7 @@ brezhnev
 briar
 briard
 briarroot
+briars
 briarwood
 briary
 bribable
@@ -15183,7 +15183,6 @@ cigars
 ciggy
 cilantro
 cilia
-cilial
 ciliary
 ciliata
 ciliate
@@ -18901,7 +18900,6 @@ creepiness
 creeping
 creeps
 creepy
-crees
 creese
 cremains
 cremate
@@ -19026,7 +19024,6 @@ crippled
 crippling
 crips
 cris
-crise
 crises
 crisis
 crisp
@@ -26968,7 +26965,6 @@ erasure
 erato
 eratosthenes
 erbium
-ercilla
 ere
 erebus
 erect
@@ -38474,8 +38470,6 @@ ianfu
 iapetus
 iatrogenic
 ibadan
-iberia
-iberian
 iberis
 ibert
 ibex
@@ -53376,8 +53370,8 @@ nikab
 nikah
 nikau
 nil
-nilas
 nilgai
+nill
 nills
 nilotic
 nilpotent
@@ -66698,6 +66692,7 @@ rerig
 rerun
 reruns
 res
+resail
 resale
 resam
 resat
@@ -66774,6 +66769,7 @@ resile
 resilience
 resiliency
 resilient
+resilin
 resin
 resinate
 resinated
@@ -68823,7 +68819,6 @@ saintly
 saintpaulia
 saints
 saipan
-sairs
 saith
 saivism
 sajama
@@ -71092,7 +71087,6 @@ serially
 seriate
 seriately
 seriatim
-seric
 sericeous
 sericocarpus
 sericterium
@@ -72112,6 +72106,7 @@ shyster
 sial
 sialadenitis
 sialia
+sialic
 sialidae
 sialolith
 sials
@@ -72120,8 +72115,6 @@ siamese
 sib
 sibbs
 sibelius
-siberia
-siberian
 sibia
 sibilant
 sibilate
